@@ -323,8 +323,8 @@
       }
       if (idx < 0) return;
       el.classList.add("place");
-      el.setAttribute("role", "button");
-      el.setAttribute("tabindex", "0");
+      if (el.tagName !== "BUTTON") { el.setAttribute("role", "button"); el.setAttribute("tabindex", "0"); }
+      el.setAttribute("aria-pressed", "false");
       el.setAttribute("aria-label", "Show " + el.textContent.trim() + " on the globe");
       el._pin = idx;
       chips.push(el);
@@ -335,7 +335,7 @@
     });
   }
   function markChips() {
-    chips.forEach(function (c) { c.classList.toggle("on", c._pin === selIdx || c._pin === hoverIdx); });
+    chips.forEach(function (c) { c.classList.toggle("on", c._pin === selIdx || c._pin === hoverIdx); c.setAttribute("aria-pressed", String(c._pin === selIdx)); });
   }
 
   function select(i, scroll) {

@@ -63,7 +63,7 @@
     var name = a.getAttribute("data-label") || (a.closest(".card, .pager") ? (a.querySelector("h3, b") || a).textContent : a.textContent);
     loader.querySelector(".to").textContent = name.trim().replace(/\s+/g, " ");
     loader.classList.add("on");
-    setTimeout(function () { location.href = url.href; }, reduce ? 60 : 520);
+    setTimeout(function () { location.href = url.href; }, reduce ? 60 : 320);
   });
   /* the back button can bring the page back from cache with the screen still up */
   addEventListener("pageshow", function () { loader.classList.remove("on"); });
@@ -73,6 +73,23 @@
    Twinkling stars, faint constellation lines, three named stars,
    the cursor drawing its own constellation, the odd shooting star. */
 (function () {
+  var skies = [], paused = false;
+  try { paused = localStorage.getItem("sky") === "paused"; } catch (e) {}
+  function syncButtons() {
+    document.querySelectorAll("[data-sky-toggle]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(paused));
+      var l = b.querySelector(".lbl"); if (l) l.textContent = paused ? "Play animation" : "Pause animation";
+      b.setAttribute("aria-label", paused ? "Play the star animation" : "Pause the star animation");
+    });
+  }
+  document.querySelectorAll("[data-sky-toggle]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      paused = !paused;
+      try { localStorage.setItem("sky", paused ? "paused" : "playing"); } catch (e) {}
+      syncButtons(); skies.forEach(function (s) { paused ? s.stop() : s.play(); });
+    });
+  });
+  syncButtons();
   document.querySelectorAll("canvas.sky").forEach(function (canvas) {
     var ctx = canvas.getContext && canvas.getContext("2d"); if (!ctx) return;
     var host = canvas.parentNode, d = canvas.dataset;
@@ -146,7 +163,7 @@
       }
     }
     function loop(now) { if (!running) return; frame(now); raf = requestAnimationFrame(loop); }
-    function play() { if (reduce || running || !visible || document.hidden) return; running = true; raf = requestAnimationFrame(loop); }
+    function play() { if (reduce || paused || running || !visible || document.hidden) return; running = true; raf = requestAnimationFrame(loop); }
     function stop() { running = false; cancelAnimationFrame(raf); }
 
     resize(); frame(start + 3000);
@@ -155,6 +172,7 @@
     document.addEventListener("visibilitychange", function () { document.hidden ? stop() : play(); });
     host.addEventListener("pointermove", function (e) { if (e.pointerType === "touch") return; var b = canvas.getBoundingClientRect(); mx = e.clientX - b.left; my = e.clientY - b.top; });
     host.addEventListener("pointerleave", function () { mx = my = -1e4; });
+    skies.push({ play: play, stop: stop });
     play();
   });
 })();
