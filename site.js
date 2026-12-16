@@ -28,7 +28,7 @@
   if (!top) return;
   function check() {
     var edge = night ? night.getBoundingClientRect().bottom : 0;
-    top.classList.toggle("solid", edge < 76);
+    top.classList.toggle("solid", edge < 76 || scrollY > 24);
   }
   addEventListener("scroll", check, { passive: true }); addEventListener("resize", check); check();
 
@@ -109,4 +109,105 @@
     });
   }, { rootMargin: "-150px 0px -60% 0px" });
   Object.keys(map).forEach(function (id) { io.observe(document.getElementById(id)); });
+})();
+
+/* ── gaze demo in the hero ─────────────────────────────────────────
+   The cursor stands in for the eyes. A fixation is the pointer staying
+   within a small radius; dwelling on a part of the headset fills its
+   ring and the "agent" explains it, the same dwell-then-help loop as the
+   Attention-Aware AI Agent. Touch and keyboard open the cards directly. */
+(function () {
+  var hero = document.querySelector(".hero-x"), demo = document.querySelector("[data-gaze]");
+  if (!hero || !demo) return;
+  var tilt = demo.querySelector("[data-tilt]"), spots = [].slice.call(demo.querySelectorAll(".hs"));
+  var cards = {}; spots.forEach(function (b) { cards[b.dataset.hs] = document.getElementById(b.getAttribute("aria-controls")); });
+  var ret = hero.querySelector(".reticle"), cv = hero.querySelector(".gaze-trail"), ctx = cv && cv.getContext("2d");
+  var H = {}; [].forEach.call(demo.querySelectorAll("[data-h]"), function (d) { H[d.dataset.h] = d; });
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
+  var open = null, trail = [], fx = { x: 0, y: 0, t: 0 }, dwell = { k: null, t: 0 }, last = 0, raf = 0, px = -1, py = -1;
+  var DWELL = 750, R = 42;
+
+  function show(k, by) {
+    if (open === k) return;
+    spots.forEach(function (b) { var on = b.dataset.hs === k; b.setAttribute("aria-expanded", String(on)); if (!on) b.style.setProperty("--d", 0); });
+    Object.keys(cards).forEach(function (c) { cards[c].classList.toggle("on", c === k); });
+    open = k;
+    if (H.ag) H.ag.textContent = k ? "Explaining" : "Watching";
+  }
+  spots.forEach(function (b) {
+    b.addEventListener("click", function () { show(open === b.dataset.hs ? null : b.dataset.hs); });
+    b.addEventListener("focus", function () { show(b.dataset.hs); });
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && open) show(null); });
+  document.addEventListener("click", function (e) { if (open && !e.target.closest(".hs, .hs-card")) show(null); });
+
+  function size() { if (!cv) return; var d = Math.min(devicePixelRatio || 1, 2); cv.width = hero.clientWidth * d; cv.height = hero.clientHeight * d; ctx.setTransform(d, 0, 0, d, 0, 0); }
+  size(); addEventListener("resize", size);
+
+  function nearest(x, y) {
+    var best = null, bd = 1e9;
+    spots.forEach(function (b) { var r = b.getBoundingClientRect(), h = hero.getBoundingClientRect(), dx = r.left + r.width / 2 - h.left - x, dy = r.top + r.height / 2 - h.top - y, d = Math.hypot(dx, dy); if (d < bd) { bd = d; best = b; } });
+    return bd < R ? best : null;
+  }
+  function frame(now) {
+    raf = 0;
+    if (ctx) {
+      ctx.clearRect(0, 0, cv.width, cv.height);
+      trail = trail.filter(function (p) { return now - p.t < 900; });
+      trail.forEach(function (p, i) {
+        var a = 1 - (now - p.t) / 900;
+        ctx.fillStyle = "rgba(41,151,255," + (a * .28) + ")";
+        ctx.beginPath(); ctx.arc(p.x, p.y, 3 + a * 3, 0, 6.283); ctx.fill();
+      });
+      if (trail.length > 1) {
+        ctx.strokeStyle = "rgba(142,197,255,.35)"; ctx.lineWidth = 1; ctx.beginPath();
+        trail.forEach(function (p, i) { i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y); }); ctx.stroke();
+      }
+    }
+    var t = now - fx.t; H.fix && (H.fix.textContent = Math.min(9999, Math.round(t)) + " ms");
+    hero.classList.toggle("fixed", t > 220);
+    var b = nearest(px, py);
+    if (b) {
+      if (dwell.k !== b.dataset.hs) { dwell.k = b.dataset.hs; dwell.t = now; }
+      var p = Math.min(1, (now - dwell.t) / DWELL); b.style.setProperty("--d", p);
+      if (H.tgt) H.tgt.textContent = b.getAttribute("aria-label");
+      if (p >= 1) show(b.dataset.hs);
+    } else {
+      if (dwell.k) { var ob = demo.querySelector('[data-hs="' + dwell.k + '"]'); if (ob && open !== dwell.k) ob.style.setProperty("--d", 0); }
+      dwell.k = null; if (H.tgt) H.tgt.textContent = open ? demo.querySelector('[data-hs="' + open + '"]').getAttribute("aria-label") : "\u2013";
+    }
+    if (hero.classList.contains("gazing")) raf = requestAnimationFrame(frame);
+  }
+  if (fine) {
+    hero.addEventListener("pointermove", function (e) {
+      var h = hero.getBoundingClientRect(), x = e.clientX - h.left, y = e.clientY - h.top, now = performance.now();
+      hero.classList.add("gazing"); px = x; py = y;
+      ret.style.transform = "translate(" + x + "px," + y + "px)";
+      if (Math.hypot(x - fx.x, y - fx.y) > 30) { fx = { x: x, y: y, t: now }; }
+      if (!reduce && now - last > 16) { trail.push({ x: x, y: y, t: now }); last = now; }
+      if (H.xy) H.xy.textContent = Math.round(x) + ", " + Math.round(y);
+      if (!reduce && tilt) {
+        var r = demo.getBoundingClientRect(), nx = (e.clientX - r.left) / r.width - .5, ny = (e.clientY - r.top) / r.height - .5;
+        tilt.style.transform = "rotateY(" + (nx * 8).toFixed(2) + "deg) rotateX(" + (-ny * 6).toFixed(2) + "deg)";
+      }
+      if (!raf) raf = requestAnimationFrame(frame);
+    });
+    hero.addEventListener("pointerleave", function () {
+      hero.classList.remove("gazing", "fixed"); px = py = -1e4; trail = [];
+      if (tilt) tilt.style.transform = "";
+      if (ctx) ctx.clearRect(0, 0, cv.width, cv.height);
+      spots.forEach(function (b) { if (b.dataset.hs !== open) b.style.setProperty("--d", 0); });
+      dwell.k = null; if (H.xy) H.xy.textContent = "\u2013";
+    });
+  }
+})();
+
+/* ── hardware rail arrows ─────────────────────────────────────────── */
+(function () {
+  var rail = document.querySelector("[data-grail]"); if (!rail) return;
+  var btns = document.querySelectorAll("[data-g]");
+  function step() { var c = rail.querySelector(".gcard"); return c ? (c.getBoundingClientRect().width + 18) * 2 : 600; }
+  function sync() { btns[0].disabled = rail.scrollLeft < 8; btns[1].disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 8; }
+  btns.forEach(function (b) { b.addEventListener("click", function () { rail.scrollBy({ left: step() * +b.getAttribute("data-g") }); }); });
+  rail.addEventListener("scroll", sync, { passive: true }); addEventListener("resize", sync); sync();
 })();
