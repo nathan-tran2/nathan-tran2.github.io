@@ -15,14 +15,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=39">
+<link rel="stylesheet" href="site.css?v=43">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html" data-label="Home" aria-label="Nathan Tran, home"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="29"/><path d="M19 43V21L37 43V21M28.5 21H45.5"/></svg><span>Nathan Tran</span></a>
+    <a class="brand" href="index.html" data-label="Home" aria-label="Nathan Tran, home"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polygon points="32.00,5.00 53.65,17.50 32.00,30.00 10.35,17.50" stroke-width="3.6"/><path d="M13.81 46.50 L13.81 29.50 L28.54 55.00 L28.54 38.00" stroke-width="3.6"/><path d="M35.46 38.00 L50.19 29.50 M42.83 33.75 L42.83 50.75" stroke-width="3.6"/></g></svg><span>Nathan Tran</span></a>
     <nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="experience.html">Experience</a><a href="about.html">About</a></nav>
     <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to light mode"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
     <a class="btn cv" href="Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a>
@@ -36,22 +36,22 @@
 </section>
 <section class="sec">
   <div class="wrap">
-    <div class="head"><div><h2>Research</h2><p>XR work on gaze, physiological sensing and AI agents.</p></div></div>
+    <div class="head"><div><h2>Research</h2><p>XR research on gaze, physiological sensing, haptics and AI agents.</p></div></div>
     <div class="grid"><a class="card" href="projects/mrpilot.html" id="mrpilot">
-  <div class="pic"><img src="images/photos/robot-arm.jpg?v=1" alt="" loading="lazy"></div>
-  <div class="txt"><span class="tag">Agents &middot; Preprint</span><h3>MRPilot</h3><p>Supervising LLM-driven robot teams from mixed reality. A preprint on arXiv.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="pic prod"><img src="images/products/robot-arm.webp?v=1" alt="" loading="lazy"></div>
+  <div class="txt"><span class="tag">Agents &middot; Preprint</span><h3>MRPilot</h3><p>Supervising LLM-driven robot teams from mixed reality. A preprint on arXiv.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a><a class="card" href="projects/attention-agent.html" id="attention-agent">
-  <div class="pic"><img src="images/photos/quest3.jpg?v=1" alt="" loading="lazy"></div>
-  <div class="txt"><span class="tag">Gaze &middot; In progress</span><h3>Attention-Aware AI Agent</h3><p>Eye tracking tells a VR agent when you&rsquo;re stuck, so help arrives before you ask.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="pic prod"><img src="images/products/quest3.webp?v=1" alt="" loading="lazy"></div>
+  <div class="txt"><span class="tag">Gaze &middot; In progress</span><h3>Attention-Aware AI Agent</h3><p>Eye tracking tells a VR agent when you&rsquo;re stuck, so help arrives before you ask.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a><a class="card" href="projects/pulsecoach.html" id="pulsecoach">
-  <div class="pic"><img src="images/pulsecoach-fig1.jpg?v=1" alt="" loading="lazy"></div>
-  <div class="txt"><span class="tag">Sensing &middot; UIST &rsquo;26 contest</span><h3>PulseCoach</h3><p>An AI coach reads skin response and heartbeat through EmotiBit, then times calming cues in XREAL glasses to the quiet phase of each beat.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="pic prod"><img src="images/products/emotibit.webp?v=1" alt="" loading="lazy"></div>
+  <div class="txt"><span class="tag">Sensing &middot; UIST &rsquo;26 contest</span><h3>PulseCoach</h3><p>An AI coach reads skin response and heartbeat through EmotiBit, then times calming cues in XREAL glasses to the quiet phase of each beat.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a><a class="card" href="projects/cqb-trainer.html" id="cqb-trainer">
-  <div class="pic"><img src="images/photos/quest3-controller.jpg?v=1" alt="" loading="lazy"></div>
-  <div class="txt"><span class="tag">Training &middot; In development</span><h3>CQB Trainer</h3><p>A mixed-reality training system that combines eye tracking and haptic feedback.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="pic prod"><img src="images/products/vr-rifle.webp?v=1" alt="" loading="lazy"></div>
+  <div class="txt"><span class="tag">Training &middot; In development</span><h3>CQB Trainer</h3><p>A mixed-reality training system that combines eye tracking and haptic feedback.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a><a class="card" href="projects/playground-plus.html" id="playground-plus">
-  <div class="pic"><img src="images/photos/projector.jpg?v=1" alt="" loading="lazy"></div>
-  <div class="txt"><span class="tag">Vision &middot; Lab project</span><h3>Playground+</h3><p>A projected play space with ZED 2i depth sensing, where an AI writes games around the toys on the floor. Now tracking at 60 FPS in 720p.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="pic prod"><img src="images/products/projector.webp?v=1" alt="" loading="lazy"></div>
+  <div class="txt"><span class="tag">Vision &middot; Lab project</span><h3>Playground+</h3><p>A projected play space with ZED 2i depth sensing, where an AI writes games around the toys on the floor. Now tracking at 60 FPS in 720p.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a></div>
   </div>
 </section>
@@ -60,7 +60,7 @@
     <div>
       <p class="tag">Full-stack ML app</p>
       <h2>Autoestima</h2>
-      <p class="sub">Photograph a car and see what it's worth today, where its value is headed over five years, and whether a listing is a good deal.</p>
+      <p class="sub">Photograph a car and see what it&rsquo;s worth today, where its value is headed over five years, and whether a listing is a good deal.</p>
       <dl class="facts">
         <div><dt>Course</dt><dd>CSC 422, Fall 2026</dd></div>
         <div><dt>Team</dt><dd>Three people</dd></div>
@@ -80,22 +80,22 @@
     <div class="head"><div><h2>Software</h2><p>Coursework and personal builds, from computer vision to full-stack platforms.</p></div></div>
     <div class="grid"><a class="card" href="projects/facial-recognition-atm.html" id="facial-recognition-atm">
   <div class="pic"><img class="cv-d" src="images/cover-terminal.svg?v=8" alt="" loading="lazy"><img class="cv-l" src="images/cover-terminal-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></div>
-  <div class="txt"><span class="tag">Solo project</span><h3>Facial Recognition ATM</h3><p>Your face replaces the PIN: Haar cascades find it, LBPH recognizes it, and a SQLite-backed command line runs the account.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="txt"><span class="tag">Computer vision &middot; Solo project</span><h3>Facial Recognition ATM</h3><p>Your face replaces the PIN: Haar cascades find it, LBPH recognizes it, and a SQLite-backed command line runs the account.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a><a class="card" href="projects/wolfcafe.html" id="wolfcafe">
   <div class="pic"><img class="cv-d" src="images/cover-cafe.svg?v=8" alt="" loading="lazy"><img class="cv-l" src="images/cover-cafe-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></div>
-  <div class="txt"><span class="tag">CSC 326 team project</span><h3>WolfCafe</h3><p>Caf&eacute; ordering with JWT-secured roles for admins, staff, customers and drivers, covered by 198 JUnit and Mockito tests.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="txt"><span class="tag">Full-stack &middot; CSC 326 team project</span><h3>WolfCafe</h3><p>Caf&eacute; ordering with JWT-secured roles for admins, staff, customers and drivers, covered by 198 JUnit and Mockito tests.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a><a class="card" href="projects/coffeemaker.html" id="coffeemaker">
   <div class="pic"><img class="cv-d" src="images/cover-brew.svg?v=8" alt="" loading="lazy"><img class="cv-l" src="images/cover-brew-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></div>
-  <div class="txt"><span class="tag">CSC 326</span><h3>CoffeeMaker</h3><p>Recipes and inventory where every drink is made all or nothing, so stock never ends up half-spent. Built solo, then with a team.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="txt"><span class="tag">Full-stack &middot; CSC 326</span><h3>CoffeeMaker</h3><p>Recipes and inventory where every drink is made all or nothing, so stock never ends up half-spent. Built solo, then with a team.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a><a class="card" href="projects/data-structures-engine.html" id="data-structures-engine">
   <div class="pic"><img class="cv-d" src="images/cover-tree.svg?v=8" alt="" loading="lazy"><img class="cv-l" src="images/cover-tree-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></div>
-  <div class="txt"><span class="tag">CSC 316</span><h3>Data Structures Engine</h3><p>AVL trees, heaps, hash tables and graph algorithms written from scratch in Java, each picked by Big-O analysis.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="txt"><span class="tag">Algorithms &middot; CSC 316</span><h3>Data Structures Engine</h3><p>AVL trees, heaps, hash tables and graph algorithms written from scratch in Java, each picked by Big-O analysis.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a><a class="card" href="projects/job-application-organizer.html" id="job-application-organizer">
   <div class="pic"><img class="cv-d" src="images/cover-grid.svg?v=8" alt="" loading="lazy"><img class="cv-l" src="images/cover-grid-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></div>
-  <div class="txt"><span class="tag">Full-stack</span><h3>Job Application Organizer</h3><p>Applications move through Interview, Offer and Closed under the State pattern, with a React front end the whole team can update.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="txt"><span class="tag">Full-stack &middot; Personal project</span><h3>Job Application Organizer</h3><p>Applications move through Interview, Offer and Closed under the State pattern, with a React front end the whole team can update.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a><a class="card" href="projects/class-event-scheduler.html" id="class-event-scheduler">
   <div class="pic"><img class="cv-d" src="images/cover-calendar.svg?v=8" alt="" loading="lazy"><img class="cv-l" src="images/cover-calendar-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></div>
-  <div class="txt"><span class="tag">Team project</span><h3>Class & Event Scheduler</h3><p>Classes and personal events in one schedule, with catalog search and reminders, built across Java, C and React.</p><span class="go">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></div>
+  <div class="txt"><span class="tag">Full-stack &middot; Team project</span><h3>Class & Event Scheduler</h3><p>Classes and personal events in one schedule, with catalog search and reminders, built across Java, C and React.</p><span class="go">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div>
 </a></div>
   </div>
 </section>
@@ -104,12 +104,12 @@
   <div class="wrap">
     <div class="cta">
       <div><h2>Looking for a lab for Fall 2027.</h2>
-      <p class="say">I'm applying to M.S. and Ph.D. programs in Computer Science. If your lab works on XR, eye tracking or physiological sensing, I'd like to hear from you.</p></div>
+      <p class="say">I&rsquo;m applying to M.S. and Ph.D. programs in Computer Science. If your lab works on XR, eye tracking or physiological sensing, I&rsquo;d like to hear from you.</p></div>
       <div class="acts"><a class="btn solid" href="mailto:Nathantran247@gmail.com">Email me</a><a class="btn" href="Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></div>
     </div>
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="site.js?v=39"></script>
+<script src="site.js?v=41"></script>
 </body>
 </html>

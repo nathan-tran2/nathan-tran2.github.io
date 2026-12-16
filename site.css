@@ -90,7 +90,7 @@ ul, ol { padding: 0; list-style: none; }
 .top .wrap { display: flex; align-items: center; gap: 24px; height: 72px; }
 .top.solid { background: color-mix(in srgb, var(--bg) 88%, transparent); color: var(--ink); border-bottom-color: var(--rule); -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px); }
 .brand { display: flex; align-items: center; gap: 12px; margin-right: auto; min-height: 44px; }
-.brand svg { width: 30px; height: 30px; flex: none; }
+.brand svg { width: 32px; height: 32px; flex: none; }
 .brand span { font-weight: 500; font-size: 15px; letter-spacing: -.005em; white-space: nowrap; }
 .links { display: flex; gap: 22px; }
 .links a { font-size: 15px; opacity: .78; transition: opacity .2s; min-height: 44px; min-width: 44px; justify-content: center; display: inline-flex; align-items: center; position: relative; }
@@ -558,3 +558,24 @@ h2.xl { font-weight: 700; font-size: clamp(36px, 4.6vw, 56px); letter-spacing: -
 .photo-row figcaption, .hero-pic figcaption { font-size: 13px; color: var(--mut); padding: 10px 14px 12px; line-height: 1.45; }
 @media (max-width: 640px) { .photo-row { grid-template-columns: 1fr; } }
 .hero-pic.photo img { max-height: 600px; object-fit: cover; }
+
+/* ---------- consistency pass ---------- */
+/* one primary action style everywhere: Apple blue */
+.btn.solid, .night .btn.solid { background: var(--blue-btn); border-color: var(--blue-btn); color: #fff; }
+.btn.solid:hover { background: #0077ED; border-color: #0077ED; }
+/* one heading size for every section title */
+.head h2, h2.big, h2.xl { font-weight: 700; font-size: clamp(32px, 3.8vw, 48px); letter-spacing: -.035em; line-height: 1.08; }
+/* project links read the same everywhere */
+.card .go { color: var(--blue); font-weight: 400; font-size: 16px; gap: 0; }
+.card:hover .go { text-decoration: underline; text-underline-offset: 3px; }
+.photo-row .diagram img { object-fit: contain; background: var(--card); }
+@media (max-width: 1000px) { .hud { display: none; } }
+
+/* Product stage: cut-out hardware on a studio backdrop, same in both themes */
+.prod, .photo-row .prod img { --stage: radial-gradient(120% 95% at 50% 26%, #303035 0%, #18181B 55%, #0C0C0E 100%); }
+.pic.prod, .gpic.prod, .hero-pic.prod, .photo-row .prod img { background: var(--stage); }
+.pic.prod img, .gpic.prod img, .photo-row .prod img { object-fit: contain; padding: 10% 11%; filter: drop-shadow(0 26px 30px rgba(0,0,0,.55)); }
+.gpic.prod img { padding: 12% 13%; }
+.hcard .pic.prod { border-radius: 16px 0 0 0; border: 1px solid var(--rule); border-right: 0; border-bottom: 0; height: 86%; }
+.hcard .pic.prod img { border: 0; border-radius: 0; width: 100%; height: 100%; max-height: none; object-position: center; padding: 8% 9%; }
+.hero-pic.photo.prod img { height: clamp(300px, 44vw, 540px); max-height: none; object-fit: contain; padding: clamp(28px, 5vw, 64px); filter: drop-shadow(0 34px 40px rgba(0,0,0,.6)); }
