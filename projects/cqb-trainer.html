@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CQB Trainer · Nathan Tran</title>
+<meta name="description" content="A mixed-reality room-clearing trainer that scores where a trainee looks, not only what they hit.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="CQB Trainer · Nathan Tran">
+<meta property="og:description" content="A mixed-reality room-clearing trainer that scores where a trainee looks, not only what they hit.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css?v=36">
+<script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html" data-label="Home" aria-label="Nathan Tran, home"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="29"/><path d="M19 43V21L37 43V21M28.5 21H45.5"/></svg><span>Nathan Tran</span></a>
+    <nav class="links" aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../experience.html">Experience</a><a href="../about.html">About</a></nav>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to light mode"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+    <a class="btn cv" href="../Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Open menu"><svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+</header>
+<div class="sheet" id="sheet"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../experience.html">Experience</a><a href="../about.html">About</a><a class="btn" href="../Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></div>
+<main id="main">
+<nav class="localnav" aria-label="CQB Trainer sections"><div class="wrap"><a class="name" href="#main">CQB Trainer</a><div class="secs"><a href="#overview">Overview</a><a href="#what-it-measures">What it measures</a><a href="#how-it-s-built">How it’s built</a><a href="#data">Data</a><a href="#safety">Safety</a><a href="#next-steps">Next steps</a></div></div></nav>
+<section class="banner project">
+  <div class="wrap"><p class="crumb"><a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> Gaze and training</p><h1>CQB Trainer</h1><p class="lede">A mixed-reality room-clearing trainer that scores where a trainee looks, not only what they hit.</p></div>
+</section>
+<div class="wrap">
+  <dl class="meta"><div><dt>Role</dt><dd>Lead developer</dd></div><div><dt>Status</dt><dd>First prototype, in development</dd></div><div><dt>Hardware</dt><dd>Meta Quest 3, Pupil Labs Neon XR</dd></div><div><dt>Engine</dt><dd>Unity 6, OpenXR passthrough</dd></div></dl>
+  
+  <figure class="hero-pic photo"><img src="../images/gear-neon-xr.jpg?v=1" alt="A Pupil Labs Neon XR eye-tracking module on its mount beside a Meta Quest 3 headset." loading="lazy"><figcaption>The trainer runs on a Meta Quest 3 fitted with a Pupil Labs Neon XR eye tracker. Image: Pupil Labs.</figcaption></figure>
+  <section class="doc" id="overview"><h2>Overview</h2><div class="body"><p>Close-quarters training usually grades the outcome: who got shot, and how fast the room was clear. It rarely sees the part that decides the outcome, which is where the trainee looked first and whether they checked a person&rsquo;s hands before deciding.</p><p>CQB Trainer puts the trainee in their own real room through Quest 3 passthrough. Virtual people with known roles stand in it: a hostile, a kneeling hostage, a civilian holding a phone, a teammate. The trainee clears the room holding the right controller as a pistol, with a gun model drawn over it, while a Neon XR eye tracker records every glance.</p></div></section>
+<section class="doc" id="what-it-measures"><h2>What it measures</h2><div class="body"><ol class="steps"><li><b>First look at each person, and at their hands</b><span>The Neon gaze ray is tested against each person and a separate hands zone, so the trainer knows whether a decision came before or after the hands were seen.</span></li><li><b>Corners checked</b><span>A corner, doorway or window counts as checked once gaze stays on it for 0.12 seconds.</span></li><li><b>Flagging</b><span>If the barrel ray covers a teammate or hostage for 0.1 seconds, it is logged and the controller buzzes.</span></li><li><b>Shoot or no-shoot</b><span>Every trigger pull is scored against the person&rsquo;s role: hostile is correct, hostage, civilian or teammate is wrong, nothing is a miss.</span></li><li><b>Time to clear</b><span>From drill start until every hostile is down, or a manual end.</span></li><li><b>Night mode</b><span>A simulated night-vision view narrows the field of view, darkens and tints the passthrough and adds grain.</span></li></ol></div></section>
+<section class="doc" id="how-it-s-built"><h2>How it’s built</h2><div class="body"><ul class="dots"><li>A single <b>Trainer Rig</b> component pulls in everything else: a drill manager, role targets, check zones, the weapon tracker, night mode and an event log.</li><li>The gaze layer is my own toolkit from my eye-tracking VR work, reused unchanged: Neon gaze turned into a world-space ray with One Euro smoothing, a freeze during blinks, raycast enter and exit events, a per-frame CSV logger and a 9-point accuracy test.</li><li>A UDP bridge sends trainer events (shots, flags, first looks) to my Neon desktop app, where they land in the same file as blinks, fixations and pupil size.</li><li>The weapon tracker hides the controller model, draws a pistol over it and turns off that hand&rsquo;s teleport and pointer, so the trigger only fires.</li><li>A demo room builds a full scenario from code: four corners, a hostile, a kneeling hostage, a civilian with a phone and a teammate, sized to match the real room.</li></ul></div></section>
+<section class="doc" id="data"><h2>Data</h2><div class="body"><p>After each drill a summary appears in front of the trainee and is saved as JSON: times, first looks per person, shots, flags and corners. Every event also goes to a CSV with drill time and Unix time, so it lines up with the per-frame gaze log and the Neon app&rsquo;s recordings. A script turns a folder of drills into tables for analysis.</p></div></section>
+<section class="doc" id="safety"><h2>Safety</h2><div class="body"><p>The only weapon is the controller, so nothing can be fired. The plan notes that any later replicas would need full-seal eye protection that fits the headset and a safety officer, with no marking rounds in headset mode.</p></div></section>
+<section class="doc" id="next-steps"><h2>Next steps</h2><div class="body"><ul class="dots"><li>Test the demo room in the Unity editor, then on the Quest.</li><li>A truer night-vision look using per-pixel passthrough, measured for latency.</li><li>Real role-players instead of virtual people, tracked by ZED 2i room cameras using the Playground+ code.</li><li>Heart rate from EmotiBit, the PulseCoach sensor, added to the event stream to chart stress against performance.</li><li>Teammates, a team-leader view and replay.</li></ul></div></section>
+<section class="doc" id="tools"><h2>Tools</h2><div class="body"><ul class="chips"><li class="chip">Unity 6</li><li class="chip">C#</li><li class="chip">Meta Quest 3</li><li class="chip">Pupil Labs Neon XR</li><li class="chip">OpenXR</li><li class="chip">Passthrough</li><li class="chip">Eye Tracking</li><li class="chip">Python</li><li class="chip">UDP</li><li class="chip">One Euro Filter</li></ul></div></section>
+
+  <nav class="pager" aria-label="More projects">
+    <a href="pulsecoach.html"><span>Previous</span><b>PulseCoach</b></a>
+    <a class="next" href="playground-plus.html"><span>Next</span><b>Playground+</b></a>
+  </nav>
+</div>
+<div style="height:clamp(72px,9vw,120px)"></div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cta">
+      <div><h2>Looking for a lab for Fall 2027.</h2>
+      <p class="say">I'm applying to M.S. and Ph.D. programs in Computer Science. If your lab works on XR, eye tracking or physiological sensing, I'd like to hear from you.</p></div>
+      <div class="acts"><a class="btn solid" href="mailto:Nathantran247@gmail.com">Email me</a><a class="btn" href="../Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></div>
+    </div>
+    <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
+  </div>
+</footer>
+<script src="../site.js?v=36"></script>
+</body>
+</html>
