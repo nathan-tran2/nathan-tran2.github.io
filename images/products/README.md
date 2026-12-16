@@ -14,13 +14,13 @@ The browser reads the image itself, not the extension. A `.png` or `.jpg` saved 
 
 | File | Shown on |
 | --- | --- |
-| quest3.webp | Home (slide and hardware row), Projects, Attention-Aware AI Agent |
+| quest3.webp | Home (hardware row) |
 | quest3s.webp | Home (hardware row) |
 | vision-pro.webp | Home (hardware row) |
 | xreal-air.webp | Home (hardware row), PulseCoach |
 | emotibit.webp | Home (slide and hardware row), Projects, PulseCoach |
 | vr-rifle.webp | Home (slide and hardware row), Projects, CQB Trainer |
-| neon-xr.webp | Home (hardware row), CQB Trainer |
+| neon-xr.webp | Home (slide and hardware row), Projects, Attention-Aware AI Agent, CQB Trainer |
 | haptic-vest.webp | Home (hardware row), CQB Trainer |
 | projector.webp | Home (hardware row), Playground+ |
 | stereo-camera.webp | Home (hardware row), Playground+ |
