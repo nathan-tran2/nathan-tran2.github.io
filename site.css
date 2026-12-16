@@ -579,3 +579,7 @@ h2.xl { font-weight: 700; font-size: clamp(36px, 4.6vw, 56px); letter-spacing: -
 .hcard .pic.prod { border-radius: 16px 0 0 0; border: 1px solid var(--rule); border-right: 0; border-bottom: 0; height: 86%; }
 .hcard .pic.prod img { border: 0; border-radius: 0; width: 100%; height: 100%; max-height: none; object-position: center; padding: 8% 9%; }
 .hero-pic.photo.prod img { height: clamp(300px, 44vw, 540px); max-height: none; object-fit: contain; padding: clamp(28px, 5vw, 64px); filter: drop-shadow(0 34px 40px rgba(0,0,0,.6)); }
+.card .pic.diagram { background: #fff; }
+.card .pic.diagram img { object-fit: contain; }
+.photo-row .wide img { aspect-ratio: 16 / 9; }
+.hero-pic img { height: auto; display: block; }
