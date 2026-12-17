@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data Structures Engine · Nathan Tran</title>
-<meta name="description" content="A Java system built directly on AVL trees, heaps and adjacency lists.">
+<meta name="description" content="Data Structures Engine: a Java system built directly on AVL trees, heaps and adjacency lists.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Data Structures Engine · Nathan Tran">
-<meta property="og:description" content="A Java system built directly on AVL trees, heaps and adjacency lists.">
+<meta property="og:description" content="Data Structures Engine: a Java system built directly on AVL trees, heaps and adjacency lists.">
 <meta property="og:type" content="website">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="any">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=45">
+<link rel="stylesheet" href="../site.css?v=47">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
 <body>
@@ -31,24 +31,33 @@
 </header>
 <div class="sheet" id="sheet"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../experience.html">Experience</a><a href="../about.html">About</a><a class="btn" href="../Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></div>
 <main id="main">
-<nav class="localnav" aria-label="Data Structures Engine sections"><div class="wrap"><a class="name" href="#main">Data Structures Engine</a><div class="secs"><a href="#overview">Overview</a><a href="#what-it-does">What it does</a></div></div></nav>
+<nav class="localnav ptabs" aria-label="Data Structures Engine pages"><div class="wrap"><a class="name" href="#overview">Data Structures Engine</a><div class="secs"><a href="#overview">Overview</a><a href="#how">How it works</a><a href="#role">My role</a></div></div></nav>
 <section class="banner project">
   <div class="wrap"><p class="crumb"><a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> Algorithms</p><h1>Data Structures Engine</h1><p class="lede">A Java system built directly on AVL trees, heaps and adjacency lists.</p></div>
 </section>
 <div class="wrap">
-  <dl class="meta"><div><dt>Role</dt><dd>Co-creator</dd></div><div><dt>Course</dt><dd>CSC 316, Data Structures and Algorithms</dd></div><div><dt>Language</dt><dd>Java</dd></div><div><dt>Tests</dt><dd>JUnit, edge cases</dd></div></dl>
-  
-  <figure class="hero-pic"><img class="cv-d" src="../images/cover-tree.svg?v=8" alt="Data Structures Engine project illustration" loading="lazy"><img class="cv-l" src="../images/cover-tree-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></figure>
-  <section class="doc" id="overview"><h2>Overview</h2><div class="body"><p>A Java system built directly on AVL trees, binary heaps and adjacency lists rather than the standard library.</p></div></section>
-<section class="doc" id="what-it-does"><h2>What it does</h2><div class="body"><ul class="dots"><li>Loads structured data files and runs searches, sorts and lookups against them.</li><li>Schedules weighted tasks through a custom heap-backed priority queue.</li><li>Runs shortest-path and minimum-spanning-tree algorithms over a graph.</li><li>Uses hash tables with both chaining and open addressing for fast access.</li><li>Every structure was chosen against a Big-O analysis and covered by JUnit tests on the edge cases.</li></ul></div></section>
-<section class="doc" id="tools"><h2>Tools</h2><div class="body"><ul class="chips"><li class="chip">Java</li><li class="chip">AVL Trees</li><li class="chip">Heaps</li><li class="chip">Graphs</li><li class="chip">Hash Tables</li><li class="chip">JUnit</li></ul></div></section>
+<section class="tabp" id="overview" data-title="Overview" aria-label="Overview">
+<div class="tabhead"><h2>Overview</h2><p>Built on <b>hand-written data structures</b> rather than the standard library.</p></div>
+<dl class="meta"><div><dt>Role</dt><dd>Co-creator</dd></div><div><dt>Course</dt><dd>CSC 316, Data Structures and Algorithms</dd></div><div><dt>Language</dt><dd>Java</dd></div><div><dt>Tests</dt><dd>JUnit, edge cases</dd></div></dl><figure class="hero-pic cover"><img class="cv-d" src="../images/cover-tree.svg?v=8" alt="Line drawing of a tree data structure." loading="lazy"><img class="cv-l" src="../images/cover-tree-light.svg?v=8" alt="Line drawing of a tree data structure." loading="lazy"></figure><ul class="keys"><li><b>Own structures.</b>AVL trees, binary heaps, adjacency lists and hash tables, written from scratch.</li><li><b>Chosen by Big-O.</b>Every structure was picked against a complexity analysis.</li><li><b>Edge cases tested.</b>JUnit tests on the cases that usually break.</li></ul>
+<p class="nexttab"><a href="#how"><span>Next</span>How it works<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="how" data-title="How it works" aria-label="How it works">
+<div class="tabhead"><h2>How it works</h2><p>What each structure does in the system.</p></div>
+<ol class="steps"><li><b>Load and search</b><span>Loads structured data files and runs searches, sorts and lookups against them.</span></li><li><b>Schedule</b><span>Schedules weighted tasks through a custom heap-backed priority queue.</span></li><li><b>Graphs</b><span>Runs shortest-path and minimum-spanning-tree algorithms over a graph.</span></li><li><b>Fast access</b><span>Uses hash tables with both chaining and open addressing.</span></li></ol>
+<p class="nexttab"><a href="#role"><span>Next</span>My role<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="role" data-title="My role" aria-label="My role">
+<div class="tabhead"><h2>My role</h2><p>I co-created it.</p></div>
+<ul class="did"><li><b>Co-created</b> the system, choosing each structure against a Big-O analysis and testing the edge cases.</li></ul><section class="doc"><h3 class="dh">Tools</h3><div class="body"><ul class="chips"><li class="chip">Java</li><li class="chip">AVL Trees</li><li class="chip">Heaps</li><li class="chip">Graphs</li><li class="chip">Hash Tables</li><li class="chip">JUnit</li></ul></div></section>
 
+</section>
   <nav class="pager" aria-label="More projects">
     <a href="coffeemaker.html"><span>Previous</span><b>CoffeeMaker</b></a>
     <a class="next" href="job-application-organizer.html"><span>Next</span><b>Job Application Organizer</b></a>
   </nav>
 </div>
 <div style="height:clamp(72px,9vw,120px)"></div>
+<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><img src="" alt=""><p></p></dialog>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -60,6 +69,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="../site.js?v=41"></script>
+<script src="../site.js?v=47"></script>
 </body>
 </html>

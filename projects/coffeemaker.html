@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CoffeeMaker · Nathan Tran</title>
-<meta name="description" content="A recipe and inventory service, built once solo and once with a team.">
+<meta name="description" content="CoffeeMaker: a recipe and inventory service built once solo and once with a team, with Spring Boot and React.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="CoffeeMaker · Nathan Tran">
-<meta property="og:description" content="A recipe and inventory service, built once solo and once with a team.">
+<meta property="og:description" content="CoffeeMaker: a recipe and inventory service built once solo and once with a team, with Spring Boot and React.">
 <meta property="og:type" content="website">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="any">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=45">
+<link rel="stylesheet" href="../site.css?v=47">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
 <body>
@@ -31,25 +31,33 @@
 </header>
 <div class="sheet" id="sheet"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../experience.html">Experience</a><a href="../about.html">About</a><a class="btn" href="../Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></div>
 <main id="main">
-<nav class="localnav" aria-label="CoffeeMaker sections"><div class="wrap"><a class="name" href="#main">CoffeeMaker</a><div class="secs"><a href="#overview">Overview</a><a href="#the-interesting-part">The interesting part</a><a href="#how-it-s-built">How it&rsquo;s built</a></div></div></nav>
+<nav class="localnav ptabs" aria-label="CoffeeMaker pages"><div class="wrap"><a class="name" href="#overview">CoffeeMaker</a><div class="secs"><a href="#overview">Overview</a><a href="#how">How it works</a><a href="#role">My role</a></div></div></nav>
 <section class="banner project">
   <div class="wrap"><p class="crumb"><a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> Full-stack</p><h1>CoffeeMaker</h1><p class="lede">A recipe and inventory service, built once solo and once with a team.</p></div>
 </section>
 <div class="wrap">
-  <dl class="meta"><div><dt>Role</dt><dd>Solo build and team build</dd></div><div><dt>Course</dt><dd>CSC 326, Software Engineering</dd></div><div><dt>Stack</dt><dd>Spring Boot, React</dd></div><div><dt>Tests</dt><dd>About 130 JUnit tests</dd></div></dl>
-  
-  <figure class="hero-pic"><img class="cv-d" src="../images/cover-brew.svg?v=8" alt="CoffeeMaker project illustration" loading="lazy"><img class="cv-l" src="../images/cover-brew-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></figure>
-  <section class="doc" id="overview"><h2>Overview</h2><div class="body"><p>A recipe and inventory service built twice, once solo and once with a team, as the foundation for the course&rsquo;s full-stack work. A Spring Boot REST backend handles recipes, ingredients and inventory, and a React frontend consumes it over Axios.</p></div></section>
-<section class="doc" id="the-interesting-part"><h2>The interesting part</h2><div class="body"><p>Making a recipe walks its ingredients against current stock, refuses the whole order if any single one is short, and only then deducts every amount and saves. A half-made drink can never leave the inventory inconsistent.</p></div></section>
-<section class="doc" id="how-it-s-built"><h2>How it&rsquo;s built</h2><div class="body"><ul class="dots"><li>Both builds use a layered controller, service, repository structure with DTOs and hand-written mappers at the boundary.</li><li>The team version made ingredients a first-class entity with its own repository and endpoints, so new ones can be added at runtime instead of being baked into the schema.</li><li>Roughly 130 JUnit tests across the two builds, covering repositories, services and controllers.</li></ul></div></section>
-<section class="doc" id="tools"><h2>Tools</h2><div class="body"><ul class="chips"><li class="chip">Java</li><li class="chip">Spring Boot</li><li class="chip">JPA / Hibernate</li><li class="chip">REST</li><li class="chip">React</li><li class="chip">Axios</li><li class="chip">JUnit</li><li class="chip">Maven</li></ul></div></section>
+<section class="tabp" id="overview" data-title="Overview" aria-label="Overview">
+<div class="tabhead"><h2>Overview</h2><p>The foundation for the course’s full-stack work, <b>built twice.</b></p></div>
+<dl class="meta"><div><dt>Role</dt><dd>Solo build and team build</dd></div><div><dt>Course</dt><dd>CSC 326, Software Engineering</dd></div><div><dt>Stack</dt><dd>Spring Boot, React</dd></div><div><dt>Tests</dt><dd>About 130 JUnit tests</dd></div></dl><figure class="hero-pic cover"><img class="cv-d" src="../images/cover-brew.svg?v=8" alt="Line drawing of a coffee maker." loading="lazy"><img class="cv-l" src="../images/cover-brew-light.svg?v=8" alt="Line drawing of a coffee maker." loading="lazy"></figure><ul class="keys"><li><b>No half-made drinks.</b>Making a recipe checks every ingredient first, and only then deducts anything.</li><li><b>Ingredients as data.</b>The team build made ingredients a first-class entity, addable at runtime.</li><li><b>Tested twice over.</b>Roughly 130 JUnit tests across the two builds.</li></ul>
+<p class="nexttab"><a href="#how"><span>Next</span>How it works<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="how" data-title="How it works" aria-label="How it works">
+<div class="tabhead"><h2>How it works</h2><p>A layered Spring Boot backend, a React frontend over Axios, and <b>one rule that keeps inventory consistent.</b></p></div>
+<p class="verdict">Making a recipe walks its ingredients against current stock, <b>refuses the whole order if any single one is short</b>, and only then deducts every amount and saves.</p><div class="gallery fit"><figure class="fit"><button type="button" aria-label="Enlarge: The backend’s classes, layer by layer: controllers, services, repositories and models."><img src="../images/projects/coffeemaker/classes.jpg" alt="A UML class diagram of the CoffeeMaker backend in layers." loading="lazy"></button><figcaption>The backend’s classes, layer by layer: controllers, services, repositories and models.</figcaption></figure><figure class="fit"><button type="button" aria-label="Enlarge: Making a recipe, step by step: check every ingredient, then deduct and save."><img src="../images/projects/coffeemaker/sequence.jpg" alt="A UML sequence diagram of making a recipe." loading="lazy"></button><figcaption>Making a recipe, step by step: check every ingredient, then deduct and save.</figcaption></figure></div><section class="doc"><h3 class="dh">How it’s built</h3><div class="body"><ul class="dots"><li>Both builds use a layered controller, service, repository structure with DTOs and hand-written mappers at the boundary.</li><li>The team version made ingredients a first-class entity with its own repository and endpoints.</li><li>Roughly 130 JUnit tests across the two builds, covering repositories, services and controllers.</li></ul></div></section>
+<p class="nexttab"><a href="#role"><span>Next</span>My role<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="role" data-title="My role" aria-label="My role">
+<div class="tabhead"><h2>My role</h2><p>I built it twice.</p></div>
+<ul class="did"><li><b>Solo build:</b> the full backend and frontend on my own.</li><li><b>Team build:</b> the same service with a team, extending it with ingredients as their own entity.</li><li><b>Design diagrams:</b> drew the UML class and sequence diagrams shown here.</li></ul><section class="doc"><h3 class="dh">Tools</h3><div class="body"><ul class="chips"><li class="chip">Java</li><li class="chip">Spring Boot</li><li class="chip">JPA / Hibernate</li><li class="chip">REST</li><li class="chip">React</li><li class="chip">Axios</li><li class="chip">JUnit</li><li class="chip">Maven</li></ul></div></section>
 
+</section>
   <nav class="pager" aria-label="More projects">
     <a href="wolfcafe.html"><span>Previous</span><b>WolfCafe</b></a>
     <a class="next" href="data-structures-engine.html"><span>Next</span><b>Data Structures Engine</b></a>
   </nav>
 </div>
 <div style="height:clamp(72px,9vw,120px)"></div>
+<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><img src="" alt=""><p></p></dialog>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -61,6 +69,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="../site.js?v=41"></script>
+<script src="../site.js?v=47"></script>
 </body>
 </html>

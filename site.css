@@ -583,3 +583,105 @@ h2.xl { font-weight: 700; font-size: clamp(36px, 4.6vw, 56px); letter-spacing: -
 .card .pic.diagram img { object-fit: contain; }
 .photo-row .wide img { aspect-ratio: 16 / 9; }
 .hero-pic img { height: auto; display: block; }
+
+/* Slides: every image sits fully inside the card, never cropped or bleeding off an edge */
+.hcard { padding-right: clamp(28px, 4.4vw, 56px); padding-bottom: clamp(28px, 4.4vw, 56px); }
+.hcard .pic { align-items: center; justify-content: center; min-height: 0; }
+.hcard .pic img, .hcard.shot .pic img { width: 100%; height: auto; max-height: 100%; object-fit: contain; object-position: center; border-radius: 16px; border: 1px solid var(--rule); }
+.hcard .pic.prod { height: 100%; border-radius: 16px; border: 1px solid var(--rule); }
+.hcard .pic.prod img { border: 0; border-radius: 0; height: 100%; max-height: none; }
+@media (max-width: 760px) { .hcard { padding: 30px 26px 26px; } }
+.card .pic.focus-right img { object-position: 78% 50%; }
+
+/* ── Project pages split into tabs: each tab reads as its own short page ── */
+.ptabs .secs a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--ink); }
+@media (max-width: 760px) {
+  .ptabs .wrap { gap: 12px; }
+  .ptabs .name { display: none; }
+  .localnav.ptabs .secs { display: flex; flex: 1; gap: 20px; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  .ptabs .secs::-webkit-scrollbar { display: none; }
+}
+.tabp[hidden] { display: none; }
+.tabp { padding-bottom: 8px; }
+.tabhead { padding-top: clamp(48px, 7vw, 80px); max-width: 46rem; }
+.tabhead h2 { font-size: clamp(32px, 3.8vw, 48px); font-weight: 600; letter-spacing: -.035em; line-height: 1.08; outline: none; }
+.tabhead p { font-size: clamp(19px, 1.7vw, 22px); line-height: 1.5; color: var(--mut); margin-top: 14px; }
+.tabhead p b { color: var(--ink); font-weight: 600; }
+.doc .body p b, .doc .body li b { font-weight: 600; color: var(--ink); }
+
+/* At a glance: three takeaways, bold lead then plain text */
+.keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 32px; margin-top: clamp(32px, 4vw, 48px); }
+.keys li { border-top: 1px solid var(--rule); padding-top: 16px; color: var(--mut); font-size: 17px; line-height: 1.55; }
+.keys li b { display: block; color: var(--ink); font-weight: 600; font-size: 19px; letter-spacing: -.01em; margin-bottom: 6px; }
+@media (max-width: 860px) { .keys { grid-template-columns: 1fr; gap: 20px; } }
+
+/* A step-by-step walk with a picture beside each step */
+.flow { counter-reset: f; display: grid; gap: clamp(40px, 6vw, 72px); margin-top: clamp(36px, 5vw, 56px); }
+.flow > li { counter-increment: f; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.flow > li:nth-child(even) figure { order: 2; }
+.flow figure { border-radius: 16px; overflow: hidden; border: 1px solid var(--rule); background: var(--card); }
+.flow figure.prod { background: var(--stage); }
+.flow figure img { width: 100%; height: auto; display: block; }
+.flow figure.prod img { aspect-ratio: 4 / 3; object-fit: contain; padding: 8% 10%; filter: drop-shadow(0 22px 26px rgba(0,0,0,.5)); }
+.flow h3 { font-size: clamp(22px, 2.2vw, 28px); font-weight: 600; letter-spacing: -.025em; line-height: 1.2; }
+.flow h3::before { content: counter(f); display: block; font-size: 15px; font-weight: 500; color: var(--mut); letter-spacing: 0; margin-bottom: 10px; }
+.flow p { color: var(--mut); font-size: 17.5px; line-height: 1.65; margin-top: 10px; }
+.flow p b { color: var(--ink); font-weight: 600; }
+.flow.plain > li { grid-template-columns: 1fr; }
+@media (max-width: 860px) { .flow > li { grid-template-columns: 1fr; } .flow > li:nth-child(even) figure { order: 0; } }
+
+/* Findings: a big number, the claim in one line, then the why */
+.findings { margin-top: clamp(32px, 4vw, 48px); border-top: 1px solid var(--rule); }
+.findings li { display: grid; grid-template-columns: minmax(150px, 4fr) 8fr; gap: clamp(20px, 4vw, 56px); padding: clamp(24px, 3vw, 36px) 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
+.findings .n { font-size: clamp(48px, 6vw, 84px); font-weight: 700; letter-spacing: -.05em; line-height: .95; font-variant-numeric: tabular-nums; }
+.findings .n small { display: block; font-size: 15px; font-weight: 500; letter-spacing: 0; color: var(--mut); margin-top: 10px; line-height: 1.4; }
+.findings h3 { font-size: clamp(20px, 2vw, 26px); font-weight: 600; letter-spacing: -.02em; line-height: 1.25; }
+.findings p { color: var(--mut); font-size: 17px; line-height: 1.6; margin-top: 8px; }
+@media (max-width: 640px) { .findings li { grid-template-columns: 1fr; gap: 8px; } }
+
+/* One-line verdict, read first */
+.verdict { margin-top: clamp(32px, 4vw, 44px); padding: 22px 26px; border-radius: 16px; background: var(--card); border: 1px solid var(--rule); font-size: clamp(19px, 1.8vw, 23px); font-weight: 500; line-height: 1.45; letter-spacing: -.01em; }
+.verdict b { color: var(--blue); font-weight: 600; }
+
+/* My role: bold verb, then what it involved */
+.did { border-top: 1px solid var(--rule); }
+.did li { padding: 18px 0; border-bottom: 1px solid var(--rule); color: var(--mut); font-size: 17px; line-height: 1.6; }
+.did li b { color: var(--ink); font-weight: 600; }
+
+/* Gallery with an enlarge view */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 20px; margin-top: clamp(32px, 4vw, 48px); }
+.gallery figure { border-radius: 16px; overflow: hidden; border: 1px solid var(--rule); background: var(--card); display: flex; flex-direction: column; }
+.gallery figure.wide { grid-column: 1 / -1; }
+.gallery button { display: block; padding: 0; border: 0; background: none; cursor: zoom-in; width: 100%; }
+.gallery button img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; transition: transform .5s cubic-bezier(.2,.7,.1,1); }
+.gallery figure.fit button img { object-fit: contain; background: #fff; }
+.gallery figure.prod button img { object-fit: contain; background: var(--stage); padding: 7% 9%; }
+.gallery figure.wide button img { aspect-ratio: auto; }
+.gallery button:hover img { transform: scale(1.02); }
+.gallery figcaption { font-size: 14px; color: var(--mut); line-height: 1.45; padding: 12px 16px 14px; border-top: 1px solid var(--rule); }
+.lb { border: 0; padding: 0; background: transparent; max-width: min(1400px, 94vw); max-height: 92vh; color: #F5F5F7; }
+.lb::backdrop { background: rgba(0,0,0,.86); }
+.lb img { max-width: 100%; max-height: 82vh; display: block; margin: 0 auto; border-radius: 12px; background: #111; }
+.lb p { text-align: center; margin-top: 12px; font-size: 15px; color: #C7C7CC; }
+.lb .x { position: fixed; top: 16px; right: 16px; width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); background: rgba(30,30,32,.8); color: #fff; font-size: 22px; line-height: 1; cursor: pointer; }
+
+/* Next tab, so the pages read in order */
+.nexttab { display: flex; justify-content: flex-end; margin-top: clamp(48px, 6vw, 72px); padding-top: 24px; border-top: 1px solid var(--rule); }
+.nexttab a { font-size: clamp(20px, 2vw, 24px); font-weight: 600; letter-spacing: -.02em; color: var(--blue); min-height: 44px; display: inline-flex; align-items: center; gap: 6px; }
+.nexttab a span { color: var(--mut); font-weight: 500; font-size: 15px; margin-right: 6px; }
+.nexttab a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { .gallery button img { transition: none; } }
+.doc h3.dh { font-size: 15px; font-weight: 500; color: var(--mut); padding-top: 5px; letter-spacing: 0; }
+.hero-pic.cover { background: var(--card); }
+.hero-pic.cover img { width: 100%; height: clamp(220px, 30vw, 400px); object-fit: contain; }
+.tabp .hero-pic { margin-top: clamp(32px, 4vw, 48px); }
+.tabp .meta { margin-top: clamp(28px, 4vw, 40px); }
+figure.wide-fig { margin-top: clamp(32px, 4vw, 48px); border-radius: 16px; overflow: hidden; border: 1px solid var(--rule); background: var(--card); }
+figure.wide-fig img { width: 100%; height: auto; display: block; }
+figure.wide-fig figcaption { font-size: 13px; color: var(--mut); padding: 10px 14px 12px; line-height: 1.45; border-top: 1px solid var(--rule); }
+.hero-pic.fit { background: #fff; }
+.gallery.phones { grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+.gallery.phones button img { aspect-ratio: 9 / 19; object-fit: cover; object-position: top; }
+.flow > li:only-child h3::before { display: none; }
+.flow figure.phone { max-width: 300px; width: 100%; justify-self: center; border-radius: 22px; }
+.flow figure.phone img { max-height: 600px; object-fit: cover; object-position: top; }

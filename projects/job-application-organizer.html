@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Job Application Organizer · Nathan Tran</title>
-<meta name="description" content="A job tracker with Java backend logic behind a React frontend.">
+<meta name="description" content="Job Application Organizer: a job tracker with Java backend logic behind a React frontend.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Job Application Organizer · Nathan Tran">
-<meta property="og:description" content="A job tracker with Java backend logic behind a React frontend.">
+<meta property="og:description" content="Job Application Organizer: a job tracker with Java backend logic behind a React frontend.">
 <meta property="og:type" content="website">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="any">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=45">
+<link rel="stylesheet" href="../site.css?v=47">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
 <body>
@@ -31,24 +31,33 @@
 </header>
 <div class="sheet" id="sheet"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../experience.html">Experience</a><a href="../about.html">About</a><a class="btn" href="../Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></div>
 <main id="main">
-<nav class="localnav" aria-label="Job Application Organizer sections"><div class="wrap"><a class="name" href="#main">Job Application Organizer</a><div class="secs"><a href="#overview">Overview</a><a href="#how-it-works">How it works</a></div></div></nav>
+<nav class="localnav ptabs" aria-label="Job Application Organizer pages"><div class="wrap"><a class="name" href="#overview">Job Application Organizer</a><div class="secs"><a href="#overview">Overview</a><a href="#how">How it works</a><a href="#role">My role</a></div></div></nav>
 <section class="banner project">
   <div class="wrap"><p class="crumb"><a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> Full-stack</p><h1>Job Application Organizer</h1><p class="lede">A job tracker with Java backend logic behind a React frontend.</p></div>
 </section>
 <div class="wrap">
-  <dl class="meta"><div><dt>Role</dt><dd>Creator</dd></div><div><dt>Stack</dt><dd>Java, React</dd></div><div><dt>Pattern</dt><dd>State, with inner classes</dd></div><div><dt>Type</dt><dd>Full-stack</dd></div></dl>
-  
-  <figure class="hero-pic"><img class="cv-d" src="../images/cover-grid.svg?v=8" alt="Job Application Organizer project illustration" loading="lazy"><img class="cv-l" src="../images/cover-grid-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></figure>
-  <section class="doc" id="overview"><h2>Overview</h2><div class="body"><p>A job tracker with Java backend logic behind a React frontend, where more than one person can see and update the same pipeline.</p></div></section>
-<section class="doc" id="how-it-works"><h2>How it works</h2><div class="body"><ul class="dots"><li>The State design pattern, implemented with inner classes, drives each application through Interview, Offer and Closed, and keeps the legal transitions in one place.</li><li>ArrayLists with custom comparators handle sorting, searching and filtering.</li><li>Simulated REST endpoints update status, so changes show in the interface right away.</li><li>The architecture leans on interfaces and method overrides, so a new state can be added without touching the existing ones.</li></ul></div></section>
-<section class="doc" id="tools"><h2>Tools</h2><div class="body"><ul class="chips"><li class="chip">Java</li><li class="chip">React</li><li class="chip">REST</li><li class="chip">State Pattern</li><li class="chip">OOP</li></ul></div></section>
+<section class="tabp" id="overview" data-title="Overview" aria-label="Overview">
+<div class="tabhead"><h2>Overview</h2><p>More than one person can see and update <b>the same application pipeline.</b></p></div>
+<dl class="meta"><div><dt>Role</dt><dd>Creator</dd></div><div><dt>Stack</dt><dd>Java, React</dd></div><div><dt>Pattern</dt><dd>State, with inner classes</dd></div><div><dt>Type</dt><dd>Full-stack</dd></div></dl><figure class="hero-pic cover"><img class="cv-d" src="../images/cover-grid.svg?v=8" alt="Line drawing of a grid of cards." loading="lazy"><img class="cv-l" src="../images/cover-grid-light.svg?v=8" alt="Line drawing of a grid of cards." loading="lazy"></figure><ul class="keys"><li><b>Every stage is a state.</b>Interview, Offer and Closed, with the legal moves kept in one place.</li><li><b>Sort and filter.</b>Custom comparators for searching and sorting.</li><li><b>Easy to extend.</b>A new state can be added without touching the existing ones.</li></ul>
+<p class="nexttab"><a href="#how"><span>Next</span>How it works<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="how" data-title="How it works" aria-label="How it works">
+<div class="tabhead"><h2>How it works</h2><p>A design pattern doing the heavy lifting.</p></div>
+<ol class="steps"><li><b>State pattern</b><span>Implemented with inner classes, it drives each application through Interview, Offer and Closed.</span></li><li><b>Lists</b><span>ArrayLists with custom comparators handle sorting, searching and filtering.</span></li><li><b>Live updates</b><span>Simulated REST endpoints update status, so changes show in the interface right away.</span></li><li><b>Interfaces</b><span>The design leans on interfaces and method overrides.</span></li></ol>
+<p class="nexttab"><a href="#role"><span>Next</span>My role<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="role" data-title="My role" aria-label="My role">
+<div class="tabhead"><h2>My role</h2><p>I built it.</p></div>
+<ul class="did"><li><b>Created</b> the Java backend logic and the React frontend.</li></ul><section class="doc"><h3 class="dh">Tools</h3><div class="body"><ul class="chips"><li class="chip">Java</li><li class="chip">React</li><li class="chip">REST</li><li class="chip">State Pattern</li><li class="chip">OOP</li></ul></div></section>
 
+</section>
   <nav class="pager" aria-label="More projects">
     <a href="data-structures-engine.html"><span>Previous</span><b>Data Structures Engine</b></a>
     <a class="next" href="class-event-scheduler.html"><span>Next</span><b>Class & Event Scheduler</b></a>
   </nav>
 </div>
 <div style="height:clamp(72px,9vw,120px)"></div>
+<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><img src="" alt=""><p></p></dialog>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -60,6 +69,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="../site.js?v=41"></script>
+<script src="../site.js?v=47"></script>
 </body>
 </html>

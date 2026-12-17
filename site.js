@@ -98,7 +98,7 @@
 /* ── section bar: mark the section you're reading ───────────────── */
 (function () {
   var links = [].slice.call(document.querySelectorAll(".localnav .secs a"));
-  if (!links.length || !("IntersectionObserver" in window)) return;
+  if (!links.length || document.querySelector(".tabp") || !("IntersectionObserver" in window)) return;
   var map = {};
   links.forEach(function (a) { var el = document.getElementById(a.getAttribute("href").slice(1)); if (el) map[el.id] = a; });
   var io = new IntersectionObserver(function (es) {
@@ -210,4 +210,55 @@
   function sync() { btns[0].disabled = rail.scrollLeft < 8; btns[1].disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 8; }
   btns.forEach(function (b) { b.addEventListener("click", function () { rail.scrollBy({ left: step() * +b.getAttribute("data-g") }); }); });
   rail.addEventListener("scroll", sync, { passive: true }); addEventListener("resize", sync); sync();
+})();
+
+/* ── project tabs: each tab shows alone, like its own page ─────────
+   Without JavaScript every tab stays visible as one long page. */
+(function () {
+  var panels = [].slice.call(document.querySelectorAll(".tabp"));
+  if (!panels.length) return;
+  var links = [].slice.call(document.querySelectorAll(".ptabs .secs a"));
+  var base = document.title;
+  function show(id, move) {
+    if (!panels.some(function (p) { return p.id === id; })) id = panels[0].id;
+    panels.forEach(function (p) { p.hidden = p.id !== id; });
+    links.forEach(function (a) { if (a.getAttribute("href") === "#" + id) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+    var cur = panels.filter(function (p) { return p.id === id; })[0];
+    document.title = (id === panels[0].id ? "" : cur.getAttribute("data-title") + " · ") + base;
+    if (move) {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+      var h = cur.querySelector("h2"); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+      var on = document.querySelector('.ptabs .secs a[aria-current="page"]'); if (on) { var bar = on.parentNode; if (bar.scrollWidth > bar.clientWidth) bar.scrollLeft = Math.max(0, on.offsetLeft - bar.offsetLeft - 24); }
+    }
+  }
+  var ids = panels.map(function (p) { return p.id; });
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    var id = a.getAttribute("href").slice(1);
+    if (ids.indexOf(id) < 0) return;
+    e.preventDefault();
+    if (location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+    show(id, true);
+  });
+  window.addEventListener("popstate", function () { show(location.hash.slice(1), true); });
+  window.addEventListener("hashchange", function () { show(location.hash.slice(1), true); requestAnimationFrame(function () { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); }); });
+  show(location.hash.slice(1), false);
+  if (location.hash) { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); window.addEventListener("load", function () { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); }); }
+})();
+
+/* ── gallery: enlarge a picture ─────────────────────────────────── */
+(function () {
+  var dlg = document.querySelector(".lb");
+  if (!dlg || !dlg.showModal) return;
+  var img = dlg.querySelector("img"), cap = dlg.querySelector("p");
+  [].forEach.call(document.querySelectorAll(".gallery button"), function (b) {
+    b.addEventListener("click", function () {
+      var i = b.querySelector("img"), f = b.closest("figure"), c = f && f.querySelector("figcaption");
+      img.src = i.currentSrc || i.src; img.alt = i.alt; cap.textContent = c ? c.textContent : "";
+      dlg.showModal();
+    });
+  });
+  dlg.querySelector(".x").addEventListener("click", function () { dlg.close(); });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
 })();

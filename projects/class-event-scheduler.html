@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Class & Event Scheduler · Nathan Tran</title>
-<meta name="description" content="A scheduler for both academic classes and your own events.">
+<title>Class &amp; Event Scheduler · Nathan Tran</title>
+<meta name="description" content="Class and Event Scheduler: a scheduler for both academic classes and your own events.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="Class & Event Scheduler · Nathan Tran">
-<meta property="og:description" content="A scheduler for both academic classes and your own events.">
+<meta property="og:title" content="Class &amp; Event Scheduler · Nathan Tran">
+<meta property="og:description" content="Class and Event Scheduler: a scheduler for both academic classes and your own events.">
 <meta property="og:type" content="website">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="any">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=45">
+<link rel="stylesheet" href="../site.css?v=47">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
 <body>
@@ -31,24 +31,33 @@
 </header>
 <div class="sheet" id="sheet"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../experience.html">Experience</a><a href="../about.html">About</a><a class="btn" href="../Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></div>
 <main id="main">
-<nav class="localnav" aria-label="Class & Event Scheduler sections"><div class="wrap"><a class="name" href="#main">Class & Event Scheduler</a><div class="secs"><a href="#overview">Overview</a><a href="#how-it-works">How it works</a></div></div></nav>
+<nav class="localnav ptabs" aria-label="Class &amp; Event Scheduler pages"><div class="wrap"><a class="name" href="#overview">Class &amp; Event Scheduler</a><div class="secs"><a href="#overview">Overview</a><a href="#how">How it works</a><a href="#role">My role</a></div></div></nav>
 <section class="banner project">
-  <div class="wrap"><p class="crumb"><a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> Full-stack</p><h1>Class & Event Scheduler</h1><p class="lede">A scheduler for both academic classes and your own events.</p></div>
+  <div class="wrap"><p class="crumb"><a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> Full-stack</p><h1>Class &amp; Event Scheduler</h1><p class="lede">A scheduler for both academic classes and your own events.</p></div>
 </section>
 <div class="wrap">
-  <dl class="meta"><div><dt>Role</dt><dd>Co-creator</dd></div><div><dt>Languages</dt><dd>Java, C, React</dd></div><div><dt>Process</dt><dd>Agile sprints, GitHub</dd></div><div><dt>Tests</dt><dd>JUnit for each module</dd></div></dl>
-  
-  <figure class="hero-pic"><img class="cv-d" src="../images/cover-calendar.svg?v=8" alt="Class & Event Scheduler project illustration" loading="lazy"><img class="cv-l" src="../images/cover-calendar-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></figure>
-  <section class="doc" id="overview"><h2>Overview</h2><div class="body"><p>A scheduler covering both academic classes and user-defined events, written across Java, C and React.</p></div></section>
-<section class="doc" id="how-it-works"><h2>How it works</h2><div class="body"><ul class="dots"><li>Inheritance and polymorphism keep class behaviour and custom-event behaviour distinct while sharing a common base.</li><li>Search filters narrow a full course catalog.</li><li>Timers and flags drive reminders.</li><li>Built with a team on Agile sprints, with structured conflict resolution, GitHub for version control and JUnit tests for each module.</li></ul></div></section>
-<section class="doc" id="tools"><h2>Tools</h2><div class="body"><ul class="chips"><li class="chip">Java</li><li class="chip">C</li><li class="chip">React</li><li class="chip">JUnit</li><li class="chip">Agile</li><li class="chip">Git</li></ul></div></section>
+<section class="tabp" id="overview" data-title="Overview" aria-label="Overview">
+<div class="tabhead"><h2>Overview</h2><p>Classes and personal events <b>in one schedule</b>, written across Java, C and React.</p></div>
+<dl class="meta"><div><dt>Role</dt><dd>Co-creator</dd></div><div><dt>Languages</dt><dd>Java, C, React</dd></div><div><dt>Process</dt><dd>Agile sprints, GitHub</dd></div><div><dt>Tests</dt><dd>JUnit for each module</dd></div></dl><figure class="hero-pic cover"><img class="cv-d" src="../images/cover-calendar.svg?v=8" alt="Line drawing of a calendar." loading="lazy"><img class="cv-l" src="../images/cover-calendar-light.svg?v=8" alt="Line drawing of a calendar." loading="lazy"></figure><ul class="keys"><li><b>Two kinds of events.</b>Classes and custom events share a base but behave differently.</li><li><b>Search the catalog.</b>Filters narrow a full course catalog.</li><li><b>Reminders.</b>Timers and flags drive them.</li></ul>
+<p class="nexttab"><a href="#how"><span>Next</span>How it works<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="how" data-title="How it works" aria-label="How it works">
+<div class="tabhead"><h2>How it works</h2><p>Object-oriented design and a team process.</p></div>
+<ol class="steps"><li><b>Inheritance</b><span>Inheritance and polymorphism keep class and custom-event behaviour distinct while sharing a common base.</span></li><li><b>Search</b><span>Search filters narrow a full course catalog.</span></li><li><b>Reminders</b><span>Timers and flags drive reminders.</span></li><li><b>Team process</b><span>Agile sprints, structured conflict resolution, GitHub for version control and JUnit tests for each module.</span></li></ol>
+<p class="nexttab"><a href="#role"><span>Next</span>My role<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="role" data-title="My role" aria-label="My role">
+<div class="tabhead"><h2>My role</h2><p>I co-created it with a team.</p></div>
+<ul class="did"><li><b>Co-created</b> the scheduler across Java, C and React, working in Agile sprints.</li></ul><section class="doc"><h3 class="dh">Tools</h3><div class="body"><ul class="chips"><li class="chip">Java</li><li class="chip">C</li><li class="chip">React</li><li class="chip">JUnit</li><li class="chip">Agile</li><li class="chip">Git</li></ul></div></section>
 
+</section>
   <nav class="pager" aria-label="More projects">
     <a href="job-application-organizer.html"><span>Previous</span><b>Job Application Organizer</b></a>
     <a class="next" href="mrpilot.html"><span>Next</span><b>MRPilot</b></a>
   </nav>
 </div>
 <div style="height:clamp(72px,9vw,120px)"></div>
+<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><img src="" alt=""><p></p></dialog>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -60,6 +69,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="../site.js?v=41"></script>
+<script src="../site.js?v=47"></script>
 </body>
 </html>

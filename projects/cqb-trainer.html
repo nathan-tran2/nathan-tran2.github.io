@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CQB Trainer · Nathan Tran</title>
-<meta name="description" content="A mixed-reality training system that combines eye tracking and haptic feedback.">
+<meta name="description" content="CQB Trainer: a mixed-reality room-clearing trainer that uses eye tracking and haptics to score where a trainee looks.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="CQB Trainer · Nathan Tran">
-<meta property="og:description" content="A mixed-reality training system that combines eye tracking and haptic feedback.">
+<meta property="og:description" content="CQB Trainer: a mixed-reality room-clearing trainer that uses eye tracking and haptics to score where a trainee looks.">
 <meta property="og:type" content="website">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="any">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=45">
+<link rel="stylesheet" href="../site.css?v=47">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
 <body>
@@ -31,23 +31,38 @@
 </header>
 <div class="sheet" id="sheet"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../experience.html">Experience</a><a href="../about.html">About</a><a class="btn" href="../Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></div>
 <main id="main">
-<nav class="localnav" aria-label="CQB Trainer sections"><div class="wrap"><a class="name" href="#main">CQB Trainer</a><div class="secs"><a href="#overview">Overview</a></div></div></nav>
+<nav class="localnav ptabs" aria-label="CQB Trainer pages"><div class="wrap"><a class="name" href="#overview">CQB Trainer</a><div class="secs"><a href="#overview">Overview</a><a href="#how">How it works</a><a href="#measures">What it measures</a><a href="#role">My role</a></div></div></nav>
 <section class="banner project">
-  <div class="wrap"><p class="crumb"><a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> Training</p><h1>CQB Trainer</h1><p class="lede">A mixed-reality training system that combines eye tracking and haptic feedback.</p></div>
+  <div class="wrap"><p class="crumb"><a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> Training</p><h1>CQB Trainer</h1><p class="lede">A mixed-reality room-clearing trainer that scores where a trainee looks, not only what they do.</p></div>
 </section>
 <div class="wrap">
-  <dl class="meta"><div><dt>Role</dt><dd>Lead developer</dd></div><div><dt>Status</dt><dd>In development</dd></div><div><dt>Lab</dt><dd>Extended Horizon Lab, NC State</dd></div><div><dt>Focus</dt><dd>Mixed reality, eye tracking, haptics</dd></div></dl>
-  
-  <figure class="hero-pic photo prod"><img src="../images/products/vr-rifle.webp?v=1" alt="A white rifle-shaped training controller with orange grip and trigger." loading="lazy"><figcaption>Rifle-shaped training controllers put a realistic prop in the trainee&rsquo;s hands. Image: ACE.</figcaption></figure>
-  <section class="doc" id="overview"><h2>Overview</h2><div class="body"><p>CQB Trainer is a mixed-reality training system I&rsquo;m leading in the Extended Horizon Lab. It brings together eye tracking inside the headset and haptic feedback on the body, so training can respond to where a trainee looks and what they feel, not only what they do.</p><p>Details are held back while the work is in progress.</p><div class="photo-row"><figure class="prod"><img src="../images/products/neon-xr.webp?v=1" alt="A Pupil Labs Neon XR eye-tracking module beside the headset it mounts in." loading="lazy"><figcaption>Neon XR eye tracking mounts inside the headset. Image: Pupil Labs.</figcaption></figure><figure class="prod"><img src="../images/products/haptic-vest.webp?v=1" alt="A black haptic vest." loading="lazy"><figcaption>Haptic vests let trainees feel contact on the body. Image: bHaptics.</figcaption></figure></div></div></section>
-<section class="doc" id="tools"><h2>Tools</h2><div class="body"><ul class="chips"><li class="chip">Unity 6</li><li class="chip">C#</li><li class="chip">Meta Quest 3</li><li class="chip">Pupil Labs Neon XR</li><li class="chip">Haptics</li><li class="chip">Mixed Reality</li><li class="chip">Eye Tracking</li></ul></div></section>
+<section class="tabp" id="overview" data-title="Overview" aria-label="Overview">
+<div class="tabhead"><h2>Overview</h2><p>In close quarters, <b>seeing the right thing first is the skill.</b> CQB Trainer measures it.</p></div>
+<dl class="meta"><div><dt>Role</dt><dd>Lead developer</dd></div><div><dt>Status</dt><dd>First prototype, in testing</dd></div><div><dt>Lab</dt><dd>Extended Horizon Lab, NC State</dd></div><div><dt>Hardware</dt><dd>Meta Quest 3, Pupil Labs Neon XR, haptics</dd></div></dl><figure class="hero-pic photo prod"><img src="../images/products/vr-rifle.webp?v=1" alt="A white rifle-shaped training controller with orange grip and trigger." loading="lazy"><figcaption>Rifle-shaped training controllers put a realistic prop in the trainee’s hands. Image: ACE.</figcaption></figure><ul class="keys"><li><b>Your real room.</b>The trainee sees their actual room through passthrough, with virtual people placed in it.</li><li><b>Every look is scored.</b>Because the app knows each person’s role, it can tell whether the trainee looked at the right person, and their hands, first.</li><li><b>Built on my gaze toolkit.</b>The eye-tracking scripts come straight from my Attention-Aware AI Agent project, so a fix in one carries to the other.</li></ul><section class="doc"><h3 class="dh">What it is</h3><div class="body"><p>One trainee wears a Meta Quest 3 with a Pupil Labs Neon XR eye tracker and clears a room holding a training controller. Eye tracking inside the headset and haptic feedback on the body let training respond to <b>where a trainee looks and what they feel</b>, not only what they do.</p><p>After each drill a summary appears in front of the trainee and is saved for analysis.</p></div></section>
+<p class="nexttab"><a href="#how"><span>Next</span>How it works<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="how" data-title="How it works" aria-label="How it works">
+<div class="tabhead"><h2>How it works</h2><p>A drill, from the doorway to the summary.</p></div>
+<ol class="flow"><li><figure class="prod"><img src="../images/products/quest3.webp?v=1" alt="A Meta Quest 3 headset with its controllers." loading="lazy"></figure><div><h3>Place the scenario in your room</h3><p>Stand at a real doorway and press one button: the scenario is placed one metre in front of you, facing the way you face. You set the room’s width and depth to match your real one, so no one ends up inside a wall.</p></div></li><li><figure class="prod"><img src="../images/products/neon-xr.webp?v=1" alt="The Neon XR eye-tracking module beside the headset it mounts in." loading="lazy"></figure><div><h3>Eye tracking follows every look</h3><p>The Neon XR gaze ray is turned into the room every frame, smoothed, and checked against each person, their hands and each corner.</p></div></li><li><figure class="prod"><img src="../images/products/vr-rifle.webp?v=1" alt="A rifle-shaped training controller." loading="lazy"></figure><div><h3>The controller becomes the trainer</h3><p>A model is drawn over the controller, with a ray down the barrel. If that ray covers a teammate or a hostage, the controller buzzes.</p></div></li><li><figure class="prod"><img src="../images/products/haptic-vest.webp?v=1" alt="A black haptic vest." loading="lazy"></figure><div><h3>Feel it on the body</h3><p>Haptic feedback starts with the controller and extends to body-worn haptics, so contact is felt as well as seen.</p></div></li></ol><section class="doc"><h3 class="dh">Night mode</h3><div class="body"><p>A simulated night-vision mode narrows the field of view and darkens, tints and adds grain to the passthrough view, so the same drill can be run in low light.</p></div></section>
+<p class="nexttab"><a href="#measures"><span>Next</span>What it measures<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="measures" data-title="What it measures" aria-label="What it measures">
+<div class="tabhead"><h2>What it measures</h2><p>The app knows every person’s role, so <b>attention and decisions can be scored objectively.</b></p></div>
+<ul class="findings"><li><div class="n">1st<small>look</small></div><div><h3>Who did you look at first, and at their hands?</h3><p>The gaze ray hitting a person, or the zone around their hands, is timed for every person in the room.</p></div></li><li><div class="n">0.12 s<small>on a corner</small></div><div><h3>Did you check every corner?</h3><p>Gaze has to stay on a corner, doorway or window zone for 0.12 seconds to count as checked.</p></div></li><li><div class="n">0.1 s<small>barrel on a person</small></div><div><h3>Did you point at someone you shouldn’t?</h3><p>If the barrel ray covers a teammate or a hostage for 0.1 seconds, it counts as flagging them, and the controller buzzes.</p></div></li><li><div class="n">Time<small>to clear</small></div><div><h3>How long did the room take?</h3><p>From the start of the drill until every threat is cleared, along with each decision the trainee made.</p></div></li></ul><section class="doc"><h3 class="dh">The data</h3><div class="body"><ul class="dots"><li><b>A summary per drill:</b> times, first looks per person, decisions, flags and corners checked.</li><li><b>An event log:</b> every event with its drill time and Unix time.</li><li><b>A per-frame gaze log:</b> gaze, the object it hit, pupil size and head pose.</li><li>Unix time lines all of them up with the eye tracker’s own recording.</li></ul></div></section><section class="doc"><h3 class="dh">Safety</h3><div class="body"><p>The headset isn’t impact-rated, so for now the only prop is the controller. Any replica or contact training would need full-seal eye protection that fits the headset and a safety officer.</p></div></section>
+<p class="nexttab"><a href="#role"><span>Next</span>My role<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="role" data-title="My role" aria-label="My role">
+<div class="tabhead"><h2>My role</h2><p>I lead the project as lead developer.</p></div>
+<ul class="did"><li><b>Designed the scoring:</b> what counts as a first look, a checked corner and a flag, and how each is timed.</li><li><b>Built the trainer in Unity and C#:</b> drill flow, people with roles, the controller tracking, night mode and the event log.</li><li><b>Reused my gaze toolkit:</b> the gaze source, pointer, logger, accuracy test and desktop bridge from my eye-tracking project.</li></ul><section class="doc"><h3 class="dh">Next</h3><div class="body"><ul class="dots"><li>Test the prototype in the editor, then on the Quest 3.</li><li>A truer night-vision look using per-pixel passthrough.</li><li>Real role-players instead of virtual people, tracked by ZED 2i room cameras from my Playground+ work.</li><li>Heart rate from EmotiBit, from PulseCoach, in the same event stream to chart stress against performance.</li><li>Teammates, a team-leader view and replay.</li></ul></div></section><section class="doc"><h3 class="dh">Tools</h3><div class="body"><ul class="chips"><li class="chip">Unity 6</li><li class="chip">C#</li><li class="chip">Meta Quest 3</li><li class="chip">Pupil Labs Neon XR</li><li class="chip">Haptics</li><li class="chip">Mixed Reality</li><li class="chip">Eye Tracking</li></ul></div></section>
 
+</section>
   <nav class="pager" aria-label="More projects">
     <a href="pulsecoach.html"><span>Previous</span><b>PulseCoach</b></a>
     <a class="next" href="playground-plus.html"><span>Next</span><b>Playground+</b></a>
   </nav>
 </div>
 <div style="height:clamp(72px,9vw,120px)"></div>
+<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><img src="" alt=""><p></p></dialog>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -59,6 +74,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="../site.js?v=41"></script>
+<script src="../site.js?v=47"></script>
 </body>
 </html>

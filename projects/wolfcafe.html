@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WolfCafe · Nathan Tran</title>
-<meta name="description" content="A full-stack caf&eacute; ordering platform with role-based access.">
+<meta name="description" content="WolfCafe: a full-stack café ordering platform with role-based access, built with Spring Boot, React and MySQL.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="WolfCafe · Nathan Tran">
-<meta property="og:description" content="A full-stack caf&eacute; ordering platform with role-based access.">
+<meta property="og:description" content="WolfCafe: a full-stack café ordering platform with role-based access, built with Spring Boot, React and MySQL.">
 <meta property="og:type" content="website">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="any">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=45">
+<link rel="stylesheet" href="../site.css?v=47">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
 <body>
@@ -31,25 +31,33 @@
 </header>
 <div class="sheet" id="sheet"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../experience.html">Experience</a><a href="../about.html">About</a><a class="btn" href="../Nathan-Tran-Resume.pdf?v=5" target="_blank" rel="noopener">Resume<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></div>
 <main id="main">
-<nav class="localnav" aria-label="WolfCafe sections"><div class="wrap"><a class="name" href="#main">WolfCafe</a><div class="secs"><a href="#overview">Overview</a><a href="#how-it-works">How it works</a><a href="#quality">Quality</a></div></div></nav>
+<nav class="localnav ptabs" aria-label="WolfCafe pages"><div class="wrap"><a class="name" href="#overview">WolfCafe</a><div class="secs"><a href="#overview">Overview</a><a href="#how">How it works</a><a href="#role">My role</a></div></div></nav>
 <section class="banner project">
-  <div class="wrap"><p class="crumb"><a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> Full-stack</p><h1>WolfCafe</h1><p class="lede">A full-stack caf&eacute; ordering platform with role-based access.</p></div>
+  <div class="wrap"><p class="crumb"><a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> Full-stack</p><h1>WolfCafe</h1><p class="lede">A full-stack café ordering platform with role-based access.</p></div>
 </section>
 <div class="wrap">
-  <dl class="meta"><div><dt>Role</dt><dd>Contributor</dd></div><div><dt>Team</dt><dd>Team project, tracked on a GitHub Projects board</dd></div><div><dt>Course</dt><dd>CSC 326, Software Engineering</dd></div><div><dt>Stack</dt><dd>Spring Boot, React, MySQL</dd></div></dl>
-  
-  <figure class="hero-pic"><img class="cv-d" src="../images/cover-cafe.svg?v=8" alt="WolfCafe project illustration" loading="lazy"><img class="cv-l" src="../images/cover-cafe-light.svg?v=8" alt="" aria-hidden="true" loading="lazy"></figure>
-  <section class="doc" id="overview"><h2>Overview</h2><div class="body"><p>A full-stack caf&eacute; ordering system: a Spring Boot REST API behind a React single-page frontend.</p></div></section>
-<section class="doc" id="how-it-works"><h2>How it works</h2><div class="body"><ul class="dots"><li>Spring Security issues JWTs and gates every endpoint against four roles: admin, staff, customer, and a delivery driver role our team added.</li><li>Orders move from pending to ready for pickup to completed, with a separate delivering and delivered path once a driver claims one.</li><li>The backend is layered controller, service, repository, with DTOs and ModelMapper keeping entities off the wire, persisted to MySQL through JPA.</li><li>Admins set a tax rate that records who changed it and when.</li></ul></div></section>
-<section class="doc" id="quality"><h2>Quality</h2><div class="body"><div class="stats"><div><b>198</b><span>JUnit and Mockito tests</span></div><div><b>4</b><span>roles, each limited to what it should reach</span></div><div><b>2</b><span>order paths: pickup and delivery</span></div><div><b>3</b><span>layers: controller, service, repository</span></div></div><p>The tests cover the repository, service and controller layers, including a suite that checks each role can reach only what it should. The Maven build runs Checkstyle and JaCoCo. We also did an accessibility pass: rem-based sizing throughout, screen-reader-friendly navigation links in place of buttons, and a colorblind-safe palette.</p></div></section>
-<section class="doc" id="tools"><h2>Tools</h2><div class="body"><ul class="chips"><li class="chip">Java</li><li class="chip">Spring Boot</li><li class="chip">Spring Security</li><li class="chip">JWT</li><li class="chip">JPA / Hibernate</li><li class="chip">MySQL</li><li class="chip">React</li><li class="chip">Vite</li><li class="chip">JUnit</li><li class="chip">Mockito</li></ul></div></section>
+<section class="tabp" id="overview" data-title="Overview" aria-label="Overview">
+<div class="tabhead"><h2>Overview</h2><p>A Spring Boot REST API behind a React single-page app, <b>where every role sees only what it should.</b></p></div>
+<dl class="meta"><div><dt>Role</dt><dd>Contributor</dd></div><div><dt>Team</dt><dd>Team project, tracked on a GitHub Projects board</dd></div><div><dt>Course</dt><dd>CSC 326, Software Engineering</dd></div><div><dt>Stack</dt><dd>Spring Boot, React, MySQL</dd></div></dl><figure class="hero-pic cover"><img class="cv-d" src="../images/cover-cafe.svg?v=8" alt="Line drawing of a coffee cup." loading="lazy"><img class="cv-l" src="../images/cover-cafe-light.svg?v=8" alt="Line drawing of a coffee cup." loading="lazy"></figure><ul class="keys"><li><b>Four roles.</b>Admin, staff, customer, and a delivery driver role our team added.</li><li><b>Two order paths.</b>Pickup, and a separate delivery path once a driver claims an order.</li><li><b>Tested at every layer.</b>198 JUnit and Mockito tests across repositories, services and controllers.</li></ul>
+<p class="nexttab"><a href="#how"><span>Next</span>How it works<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="how" data-title="How it works" aria-label="How it works">
+<div class="tabhead"><h2>How it works</h2><p>Security, orders and data, layer by layer.</p></div>
+<ol class="steps"><li><b>Sign-in and roles</b><span>Spring Security issues JWTs and gates every endpoint against four roles.</span></li><li><b>Orders</b><span>Orders move from pending to ready for pickup to completed, with a separate delivering and delivered path once a driver claims one.</span></li><li><b>Layers</b><span>Controller, service and repository, with DTOs and ModelMapper keeping entities off the wire, persisted to MySQL through JPA.</span></li><li><b>Settings with a history</b><span>Admins set a tax rate that records who changed it and when.</span></li></ol><ul class="findings"><li><div class="n">198<small>JUnit and Mockito tests</small></div><div><h3>Every layer is covered.</h3><p>Including a suite that checks each role can reach only what it should.</p></div></li><li><div class="n">4<small>roles</small></div><div><h3>Each limited to what it needs.</h3><p>Admin, staff, customer and delivery driver.</p></div></li></ul><section class="doc"><h3 class="dh">Quality and access</h3><div class="body"><p>The Maven build runs Checkstyle and JaCoCo. We also did an accessibility pass: rem-based sizing throughout, screen-reader-friendly navigation links in place of buttons, and a colorblind-safe palette.</p></div></section>
+<p class="nexttab"><a href="#role"><span>Next</span>My role<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
+</section>
+<section class="tabp" id="role" data-title="My role" aria-label="My role">
+<div class="tabhead"><h2>My role</h2><p>I contributed as part of the team.</p></div>
+<ul class="did"><li><b>Contributed</b> to a team codebase organised on a GitHub Projects board, across the backend, frontend and tests.</li></ul><section class="doc"><h3 class="dh">Tools</h3><div class="body"><ul class="chips"><li class="chip">Java</li><li class="chip">Spring Boot</li><li class="chip">Spring Security</li><li class="chip">JWT</li><li class="chip">JPA / Hibernate</li><li class="chip">MySQL</li><li class="chip">React</li><li class="chip">Vite</li><li class="chip">JUnit</li><li class="chip">Mockito</li></ul></div></section>
 
+</section>
   <nav class="pager" aria-label="More projects">
     <a href="facial-recognition-atm.html"><span>Previous</span><b>Facial Recognition ATM</b></a>
     <a class="next" href="coffeemaker.html"><span>Next</span><b>CoffeeMaker</b></a>
   </nav>
 </div>
 <div style="height:clamp(72px,9vw,120px)"></div>
+<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><img src="" alt=""><p></p></dialog>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -61,6 +69,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="../site.js?v=41"></script>
+<script src="../site.js?v=47"></script>
 </body>
 </html>
