@@ -9,13 +9,19 @@
 <meta property="og:title" content="PulseCoach · Nathan Tran">
 <meta property="og:description" content="PulseCoach: cardiac-timed XR stress regulation coaching with state-aware AI, using EmotiBit and XREAL glasses.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://nathan-tran2.github.io/projects/pulsecoach.html">
+<meta property="og:url" content="https://nathan-tran2.github.io/projects/pulsecoach.html">
+<meta property="og:image" content="https://nathan-tran2.github.io/images/og/pulsecoach.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=47">
+<link rel="stylesheet" href="../site.css?v=54">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
 <body>
@@ -38,12 +44,12 @@
 <div class="wrap">
 <section class="tabp" id="overview" data-title="Overview" aria-label="Overview">
 <div class="tabhead"><h2>Overview</h2><p>A trainee can say every line right while their body is still in alarm. <b>PulseCoach trains the body, not just the script.</b></p></div>
-<dl class="meta"><div><dt>Role</dt><dd>Co-author</dd></div><div><dt>Authors</dt><dd>Wanru Li, <b>Nathan Tran</b></dd></div><div><dt>Venue</dt><dd>UIST 2026 Student Innovation Contest submission</dd></div><div><dt>Hardware</dt><dd>EmotiBit, XREAL glasses</dd></div></dl><figure class="hero-pic photo prod"><img src="../images/products/emotibit.webp?v=1" alt="An EmotiBit sensor board stacked on its Feather microcontroller." loading="lazy"><figcaption>EmotiBit, the research-grade wearable behind PulseCoach. Photo: EmotiBit, MIT License, edited.</figcaption></figure><ul class="keys"><li><b>Trains regulation, not lines.</b>It doesn’t certify what the trainee says. It certifies that their body learned to calm down.</li><li><b>Escalates only after real recovery.</b>The scenario gets harder only once heart rate variability shows the trainee has actually recovered.</li><li><b>Cues land between heartbeats.</b>Coaching cues are timed to the quiet phase of the heartbeat, when the body is most receptive.</li></ul><section class="doc"><h3 class="dh">The problem</h3><div class="body"><p>Emergency physicians handing off a critical patient, crisis negotiators and de-escalation officers are trained on what to say under pressure, but rarely on whether their nervous system can hold up while they say it.</p><p>Existing VR rehearsal systems can’t tell the difference. PulseCoach reads that state directly.</p></div></section>
+<dl class="meta"><div><dt>Role</dt><dd>Co-author</dd></div><div><dt>Authors</dt><dd>Wanru Li, <b>Nathan Tran</b></dd></div><div><dt>Venue</dt><dd>UIST 2026 Student Innovation Contest submission</dd></div><div><dt>Hardware</dt><dd>EmotiBit, XREAL glasses</dd></div></dl><figure class="hero-pic photo prod"><img fetchpriority="high" src="../images/products/emotibit.webp?v=1" alt="An EmotiBit sensor board stacked on its Feather microcontroller." width="1600" height="639"><figcaption>EmotiBit, the research-grade wearable behind PulseCoach. Photo: EmotiBit, MIT License, edited.</figcaption></figure><ul class="keys"><li><b>Trains regulation, not lines.</b>It doesn’t certify what the trainee says. It certifies that their body learned to calm down.</li><li><b>Escalates only after real recovery.</b>The scenario gets harder only once heart rate variability shows the trainee has actually recovered.</li><li><b>Cues land between heartbeats.</b>Coaching cues are timed to the quiet phase of the heartbeat, when the body is most receptive.</li></ul><section class="doc"><h3 class="dh">The problem</h3><div class="body"><p>Emergency physicians handing off a critical patient, crisis negotiators and de-escalation officers are trained on what to say under pressure, but rarely on whether their nervous system can hold up while they say it.</p><p>Existing VR rehearsal systems can’t tell the difference. PulseCoach reads that state directly.</p></div></section>
 <p class="nexttab"><a href="#how"><span>Next</span>How it works<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
 </section>
 <section class="tabp" id="how" data-title="How it works" aria-label="How it works">
 <div class="tabhead"><h2>How it works</h2><p>A closed loop: <b>the body is read in real time, and pressure only rises once the trainee has recovered.</b></p></div>
-<figure class="wide-fig"><img src="../images/pulsecoach-fig1.jpg?v=1" alt="The PulseCoach loop: scenario and stress, sensing, then coaching timed to the heartbeat." loading="lazy"><figcaption>The three-stage training loop. Figure 1 of the paper.</figcaption></figure><ol class="flow"><li><figure class="prod"><img src="../images/products/xreal-air.webp?v=1" alt="XREAL display glasses." loading="lazy"></figure><div><h3>Deliver the scenario</h3><p>A voiced scenario plays through XREAL glasses: a medical handoff, a de-escalation or a negotiation.</p></div></li><li><figure class="prod"><img src="../images/products/emotibit.webp?v=1" alt="The EmotiBit board." loading="lazy"></figure><div><h3>Read the body</h3><p>EmotiBit picks up spikes in skin conductance as they happen, and heart rate variability shows whether the trainee is recovering or only performing calm.</p></div></li></ol><section class="doc"><h3 class="dh">Then, in order</h3><div class="body"><ol class="steps"><li><b>Gate the escalation</b><span>The scenario only escalates once heart rate variability shows real recovery.</span></li><li><b>Choose a cue</b><span>When skin conductance is high and heart rate variability is suppressed, the AI coach chooses a paced-breathing cue, an encouraging redirect or a pause.</span></li><li><b>Time the cue to the heart</b><span>The cue appears in the diastolic window of the heartbeat, predicted 300–500 ms ahead from detected R-peaks.</span></li></ol></div></section>
+<figure class="wide-fig"><img src="../images/pulsecoach-fig1.jpg?v=1" alt="The PulseCoach loop: scenario and stress, sensing, then coaching timed to the heartbeat." loading="lazy" width="1876" height="1112"><figcaption>The three-stage training loop. Figure 1 of the paper.</figcaption></figure><ol class="flow"><li><figure class="prod"><img src="../images/products/xreal-air.webp?v=1" alt="XREAL display glasses." loading="lazy" width="1356" height="666"></figure><div><h3>Deliver the scenario</h3><p>A voiced scenario plays through XREAL glasses: a medical handoff, a de-escalation or a negotiation.</p></div></li><li><figure class="prod"><img src="../images/products/emotibit.webp?v=1" alt="The EmotiBit board." loading="lazy" width="1600" height="639"></figure><div><h3>Read the body</h3><p>EmotiBit picks up spikes in skin conductance as they happen, and heart rate variability shows whether the trainee is recovering or only performing calm.</p></div></li></ol><section class="doc"><h3 class="dh">Then, in order</h3><div class="body"><ol class="steps"><li><b>Gate the escalation</b><span>The scenario only escalates once heart rate variability shows real recovery.</span></li><li><b>Choose a cue</b><span>When skin conductance is high and heart rate variability is suppressed, the AI coach chooses a paced-breathing cue, an encouraging redirect or a pause.</span></li><li><b>Time the cue to the heart</b><span>The cue appears in the diastolic window of the heartbeat, predicted 300–500 ms ahead from detected R-peaks.</span></li></ol></div></section>
 <p class="nexttab"><a href="#inside"><span>Next</span>Sensing and AI<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
 </section>
 <section class="tabp" id="inside" data-title="Sensing and AI" aria-label="Sensing and AI">
@@ -62,7 +68,7 @@
   </nav>
 </div>
 <div style="height:clamp(72px,9vw,120px)"></div>
-<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><img src="" alt=""><p></p></dialog>
+<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><button class="lb-nav lb-prev" type="button" aria-label="Previous picture">&lsaquo;</button><button class="lb-nav lb-next" type="button" aria-label="Next picture">&rsaquo;</button><img src="" alt=""><p></p></dialog>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -74,6 +80,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="../site.js?v=47"></script>
+<script src="../site.js?v=48"></script>
 </body>
 </html>

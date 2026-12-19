@@ -9,13 +9,19 @@
 <meta property="og:title" content="Playground+ · Nathan Tran">
 <meta property="og:description" content="Playground+: a projected play space with ZED 2i depth sensing, where an AI writes games around the toys on the floor. Now tracking at 60 FPS in 720p.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://nathan-tran2.github.io/projects/playground-plus.html">
+<meta property="og:url" content="https://nathan-tran2.github.io/projects/playground-plus.html">
+<meta property="og:image" content="https://nathan-tran2.github.io/images/og/playground-plus.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=47">
+<link rel="stylesheet" href="../site.css?v=54">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
 <body>
@@ -38,12 +44,12 @@
 <div class="wrap">
 <section class="tabp" id="overview" data-title="Overview" aria-label="Overview">
 <div class="tabhead"><h2>Overview</h2><p>A camera watches the floor, an AI writes a game around the toys that are there, and <b>a projector turns the floor into the game board.</b></p></div>
-<dl class="meta"><div><dt>Role</dt><dd>Research developer</dd></div><div><dt>Lab</dt><dd>Extended Horizon Lab, NC State</dd></div><div><dt>Hardware</dt><dd>ZED 2i, projector, webcams</dd></div><div><dt>Type</dt><dd>Projection-based mixed reality</dd></div></dl><figure class="hero-pic fit"><img src="../images/playground.jpg?v=2" alt="Playground+ setup: a projector and camera overhead, a projected play area on the floor, and agents that plan, generate and monitor play." loading="lazy"><figcaption>How Playground+ works: talk through a game idea, an agent plans and generates it, and the play runs on the projected floor.</figcaption></figure><div class="stats"><div><b>4×</b><span>the frame rate, at more than twice the pixels</span></div><div><b>60 FPS</b><span>at 720p, up from about 15 FPS at 480p</span></div><div><b>&lt;10 mm</b><span>target error for the depth calibration’s plane fit</span></div><div><b>2.2 × 1.4 m</b><span>projected play canvas on the floor</span></div></div><section class="doc"><h3 class="dh">In short</h3><div class="body"><p>Playground+ is an AI-assisted play system. A vision pipeline watches a projected floor space, a vision-language model writes a game around whichever objects are there and the child playing, and a runtime engine plays it through structured phases with speech and feedback projected onto the floor.</p><p>The original system saw the floor through one webcam and a flat 2D mapping. <b>My work gave it depth, speed and more viewpoints</b>, and set it up in the lab for a user study.</p></div></section>
+<dl class="meta"><div><dt>Role</dt><dd>Research developer</dd></div><div><dt>Lab</dt><dd>Extended Horizon Lab, NC State</dd></div><div><dt>Hardware</dt><dd>ZED 2i, projector, webcams</dd></div><div><dt>Type</dt><dd>Projection-based mixed reality</dd></div></dl><figure class="hero-pic fit"><img fetchpriority="high" src="../images/playground.jpg?v=2" alt="Playground+ setup: a projector and camera overhead, a projected play area on the floor, and agents that plan, generate and monitor play." width="1280" height="720"><figcaption>How Playground+ works: talk through a game idea, an agent plans and generates it, and the play runs on the projected floor.</figcaption></figure><div class="stats"><div><b>4×</b><span>the frame rate, at more than twice the pixels</span></div><div><b>60 FPS</b><span>at 720p, up from about 15 FPS at 480p</span></div><div><b>&lt;10 mm</b><span>target error for the depth calibration’s plane fit</span></div><div><b>2.2 × 1.4 m</b><span>projected play canvas on the floor</span></div></div><section class="doc"><h3 class="dh">In short</h3><div class="body"><p>Playground+ is an AI-assisted play system. A vision pipeline watches a projected floor space, a vision-language model writes a game around whichever objects are there and the child playing, and a runtime engine plays it through structured phases with speech and feedback projected onto the floor.</p><p>The original system saw the floor through one webcam and a flat 2D mapping. <b>My work gave it depth, speed and more viewpoints</b>, and set it up in the lab for a user study.</p></div></section>
 <p class="nexttab"><a href="#how"><span>Next</span>How it works<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
 </section>
 <section class="tabp" id="how" data-title="How it works" aria-label="How it works">
 <div class="tabhead"><h2>How it works</h2><p>Three stages, from what’s on the floor to a game being played.</p></div>
-<ol class="flow"><li><figure class="prod"><img src="../images/products/stereo-camera.webp?v=1" alt="A ZED 2i stereo camera." loading="lazy"></figure><div><h3>See the space</h3><p>Overhead cameras detect the children and toys on the projected canvas and write the scene to a shared state file.</p></div></li><li><figure><img src="../images/projects/playground/toy-dog.jpg" alt="A plush toy dog on carpet." loading="lazy"></figure><div><h3>Write a game</h3><p>A vision-language model, Qwen3-VL, generates a game for the toys and the child. A content-safety list is added to every reasoning prompt.</p></div></li><li><figure class="prod"><img src="../images/products/projector.webp?v=1" alt="A video projector." loading="lazy"></figure><div><h3>Play it</h3><p>A runtime engine runs the game in phases, with spoken prompts and visuals projected onto the 2240 × 1430 mm canvas.</p></div></li></ol>
+<ol class="flow"><li><figure class="prod"><img src="../images/products/stereo-camera.webp?v=1" alt="A ZED 2i stereo camera." loading="lazy" width="1519" height="316"></figure><div><h3>See the space</h3><p>Overhead cameras detect the children and toys on the projected canvas and write the scene to a shared state file.</p></div></li><li><figure><img src="../images/projects/playground/toy-dog.jpg" alt="A plush toy dog on carpet." loading="lazy" width="651" height="1138"></figure><div><h3>Write a game</h3><p>A vision-language model, Qwen3-VL, generates a game for the toys and the child. A content-safety list is added to every reasoning prompt.</p></div></li><li><figure class="prod"><img src="../images/products/projector.webp?v=1" alt="A video projector." loading="lazy" width="1253" height="807"></figure><div><h3>Play it</h3><p>A runtime engine runs the game in phases, with spoken prompts and visuals projected onto the 2240 × 1430 mm canvas.</p></div></li></ol>
 <p class="nexttab"><a href="#built"><span>Next</span>What I built<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
 </section>
 <section class="tabp" id="built" data-title="What I built" aria-label="What I built">
@@ -58,7 +64,7 @@
 </section>
 <section class="tabp" id="gallery" data-title="Gallery" aria-label="Gallery">
 <div class="tabhead"><h2>Gallery</h2><p>Select a picture to enlarge it.</p></div>
-<div class="gallery"><figure class="fit wide"><button type="button" aria-label="Enlarge: The setup: projector and camera overhead, agents planning the play."><img src="../images/playground.jpg?v=2" alt="The Playground+ setup diagram." loading="lazy"></button><figcaption>The setup: projector and camera overhead, agents planning the play.</figcaption></figure><figure class="prod"><button type="button" aria-label="Enlarge: ZED 2i stereo camera. Image: Stereolabs."><img src="../images/products/stereo-camera.webp?v=1" alt="A ZED 2i stereo camera." loading="lazy"></button><figcaption>ZED 2i stereo camera. Image: Stereolabs.</figcaption></figure><figure class="prod"><button type="button" aria-label="Enlarge: The projector turns the floor into the screen. Image: XGIMI."><img src="../images/products/projector.webp?v=1" alt="A video projector." loading="lazy"></button><figcaption>The projector turns the floor into the screen. Image: XGIMI.</figcaption></figure><figure><button type="button" aria-label="Enlarge: From the toy dataset I photographed: a ball."><img src="../images/projects/playground/toy-ball.jpg" alt="A small basketball on carpet." loading="lazy"></button><figcaption>From the toy dataset I photographed: a ball.</figcaption></figure><figure><button type="button" aria-label="Enlarge: From the toy dataset: a plush dog."><img src="../images/projects/playground/toy-dog.jpg" alt="A plush toy dog on carpet." loading="lazy"></button><figcaption>From the toy dataset: a plush dog.</figcaption></figure></div>
+<div class="gallery"><figure class="fit wide"><button type="button" aria-label="Enlarge: The setup: projector and camera overhead, agents planning the play."><img src="../images/playground.jpg?v=2" alt="The Playground+ setup diagram." loading="lazy" width="1280" height="720"></button><figcaption>The setup: projector and camera overhead, agents planning the play.</figcaption></figure><figure class="prod"><button type="button" aria-label="Enlarge: ZED 2i stereo camera. Image: Stereolabs."><img src="../images/products/stereo-camera.webp?v=1" alt="A ZED 2i stereo camera." loading="lazy" width="1519" height="316"></button><figcaption>ZED 2i stereo camera. Image: Stereolabs.</figcaption></figure><figure class="prod"><button type="button" aria-label="Enlarge: The projector turns the floor into the screen. Image: XGIMI."><img src="../images/products/projector.webp?v=1" alt="A video projector." loading="lazy" width="1253" height="807"></button><figcaption>The projector turns the floor into the screen. Image: XGIMI.</figcaption></figure><figure><button type="button" aria-label="Enlarge: From the toy dataset I photographed: a ball."><img src="../images/projects/playground/toy-ball.jpg" alt="A small basketball on carpet." loading="lazy" width="720" height="920"></button><figcaption>From the toy dataset I photographed: a ball.</figcaption></figure><figure><button type="button" aria-label="Enlarge: From the toy dataset: a plush dog."><img src="../images/projects/playground/toy-dog.jpg" alt="A plush toy dog on carpet." loading="lazy" width="651" height="1138"></button><figcaption>From the toy dataset: a plush dog.</figcaption></figure></div>
 
 </section>
   <nav class="pager" aria-label="More projects">
@@ -67,7 +73,7 @@
   </nav>
 </div>
 <div style="height:clamp(72px,9vw,120px)"></div>
-<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><img src="" alt=""><p></p></dialog>
+<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><button class="lb-nav lb-prev" type="button" aria-label="Previous picture">&lsaquo;</button><button class="lb-nav lb-next" type="button" aria-label="Next picture">&rsaquo;</button><img src="" alt=""><p></p></dialog>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -79,6 +85,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="../site.js?v=47"></script>
+<script src="../site.js?v=48"></script>
 </body>
 </html>

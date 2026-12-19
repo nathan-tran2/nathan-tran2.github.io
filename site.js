@@ -247,18 +247,35 @@
   if (location.hash) { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); window.addEventListener("load", function () { window.scrollTo({ top: 0, left: 0, behavior: "instant" }); }); }
 })();
 
-/* ── gallery: enlarge a picture ─────────────────────────────────── */
+/* ── gallery: enlarge a picture, then step through with arrows ── */
 (function () {
   var dlg = document.querySelector(".lb");
   if (!dlg || !dlg.showModal) return;
   var img = dlg.querySelector("img"), cap = dlg.querySelector("p");
-  [].forEach.call(document.querySelectorAll(".gallery button"), function (b) {
-    b.addEventListener("click", function () {
-      var i = b.querySelector("img"), f = b.closest("figure"), c = f && f.querySelector("figcaption");
-      img.src = i.currentSrc || i.src; img.alt = i.alt; cap.textContent = c ? c.textContent : "";
-      dlg.showModal();
+  var btns = [], cur = 0;
+  function open(i) {
+    var b = btns[i]; if (!b) return; cur = i;
+    var im = b.querySelector("img"), f = b.closest("figure"), c = f && f.querySelector("figcaption");
+    img.src = im.currentSrc || im.src; img.alt = im.alt;
+    cap.textContent = (c ? c.textContent : "") + (btns.length > 1 ? "  (" + (i + 1) + " of " + btns.length + ")" : "");
+    if (!dlg.open) dlg.showModal();
+  }
+  function step(d) { open((cur + d + btns.length) % btns.length); }
+  [].forEach.call(document.querySelectorAll(".gallery"), function (g) {
+    [].forEach.call(g.querySelectorAll("button"), function (b) {
+      b.addEventListener("click", function () {
+        btns = [].slice.call(g.querySelectorAll("button"));
+        open(btns.indexOf(b));
+      });
     });
   });
   dlg.querySelector(".x").addEventListener("click", function () { dlg.close(); });
+  dlg.querySelector(".lb-prev").addEventListener("click", function () { step(-1); });
+  dlg.querySelector(".lb-next").addEventListener("click", function () { step(1); });
+  dlg.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+  });
   dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener("close", function () { var b = btns[cur]; if (b) b.focus(); });
 })();

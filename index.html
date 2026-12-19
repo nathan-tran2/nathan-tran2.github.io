@@ -9,14 +9,21 @@
 <meta property="og:title" content="Nathan Tran · Undergraduate Researcher, NC State">
 <meta property="og:description" content="Nathan Tran builds XR systems that read gaze and physiology, so AI agents know when to step in. Undergraduate researcher in the Extended Horizon Lab at NC State.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://nathan-tran2.github.io/">
+<meta property="og:url" content="https://nathan-tran2.github.io/">
+<meta property="og:image" content="https://nathan-tran2.github.io/images/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=47">
+<link rel="stylesheet" href="site.css?v=54">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://nathan-tran2.github.io/#me", "name": "Nathan Tran", "url": "https://nathan-tran2.github.io/", "email": "mailto:Nathantran247@gmail.com", "jobTitle": "Undergraduate Researcher", "affiliation": {"@type": "Organization", "name": "Extended Horizon Lab, North Carolina State University"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "North Carolina State University"}, "knowsAbout": ["Human-computer interaction", "Extended reality", "Eye tracking", "Physiological sensing", "AI agents"], "sameAs": ["https://www.linkedin.com/in/nathan-tran2/", "https://scholar.google.com/citations?user=fZ4rutkAAAAJ", "https://github.com/nathan-tran2"]}, {"@type": "ScholarlyArticle", "name": "MRPilot: Supervising and Intervening LLM-Based Multi-Robot Teams through Mixed Reality", "author": [{"@type": "Person", "name": "Xiaoran Yang"}, {"@type": "Person", "name": "Xun Qian"}, {"@type": "Person", "name": "Yang Zhan"}, {"@id": "https://nathan-tran2.github.io/#me"}, {"@type": "Person", "name": "Ziyi Liu"}, {"@type": "Person", "name": "Qiao Jin"}], "sameAs": "https://arxiv.org/abs/2610.07477", "url": "https://nathan-tran2.github.io/projects/mrpilot.html", "publication": {"@type": "PublicationEvent", "name": "ACM CHI Conference on Human Factors in Computing Systems (CHI 2027)"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -33,12 +40,13 @@
 <main id="main">
 <section class="hero-x" aria-labelledby="hero-title">
   <div class="wrap top-copy">
+    <a class="chi-pill" href="projects/mrpilot.html"><span class="chi-mark" aria-hidden="true">CHI<i>2027</i></span><span class="chi-say"><b>Accepted to ACM CHI 2027.</b> MRPilot, co-authored with the Extended Horizon Lab.</span><span class="chev" aria-hidden="true">&rsaquo;</span></a>
     <p class="kick">Undergraduate Researcher, Extended Horizon Lab, NC State</p>
     <h1 id="hero-title">Nathan Tran</h1>
     <p class="big">Building systems that notice you.</p>
   </div>
   <figure class="stage-pic gaze-demo" data-gaze>
-    <div class="tilt" data-tilt><img src="images/gear-neon-xr.jpg?v=1" alt="A Pupil Labs Neon XR eye-tracking module on its mount, beside the Meta Quest 3 headset it fits inside." width="1135" height="575">
+    <div class="tilt" data-tilt><img src="images/gear-neon-xr.jpg?v=1" fetchpriority="high" alt="A Pupil Labs Neon XR eye-tracking module on its mount, beside the Meta Quest 3 headset it fits inside." width="1135" height="575">
       <button type="button" class="hs" data-hs="module" style="left:32.5%;top:64%" aria-expanded="false" aria-controls="hs-module" aria-label="Neon module"><i class="ring" aria-hidden="true"></i><i class="core" aria-hidden="true"></i></button>
       <div class="hs-card" id="hs-module" role="status" data-for="module" style="--x:32.5%;--y:64%"><p class="who-ag"><span aria-hidden="true"></span>Agent</p><b>Neon module</b><p>The eye cameras live in this small module. It streams gaze and pupil size into Unity in real time, the input for all my gaze work.</p><a href="projects/attention-agent.html">See it in Attention-Aware AI Agent<span aria-hidden="true"> &rsaquo;</span></a></div><button type="button" class="hs" data-hs="mount" style="left:27.5%;top:47%" aria-expanded="false" aria-controls="hs-mount" aria-label="Neon XR mount"><i class="ring" aria-hidden="true"></i><i class="core" aria-hidden="true"></i></button>
       <div class="hs-card" id="hs-mount" role="status" data-for="mount" style="--x:27.5%;--y:47%"><p class="who-ag"><span aria-hidden="true"></span>Agent</p><b>Neon XR mount</b><p>This frame holds the module inside the headset, just below the lenses, so eye tracking works in VR and mixed reality.</p><a href="projects/cqb-trainer.html">See it in CQB Trainer<span aria-hidden="true"> &rsaquo;</span></a></div><button type="button" class="hs" data-hs="lens" style="left:52%;top:42%" aria-expanded="false" aria-controls="hs-lens" aria-label="What the eye sees"><i class="ring" aria-hidden="true"></i><i class="core" aria-hidden="true"></i></button>
@@ -54,8 +62,15 @@
   <canvas class="gaze-trail" aria-hidden="true"></canvas>
   <div class="reticle" aria-hidden="true"><i></i></div>
   <div class="wrap bottom-copy">
-    <p class="lede">XR that reads gaze and physiology, and AI agents that know when to step in. Applying to M.S./Ph.D. programs for Fall 2027.</p>
+    <p class="lede">XR that reads gaze and physiology, and AI agents that know when to step in. CHI 2027 author. Applying to M.S./Ph.D. programs for Fall 2027.</p>
     <div class="acts"><a class="btn blue" href="#highlights">See my research</a><a class="lnk" href="mailto:Nathantran247@gmail.com">Email me<span class="chev" aria-hidden="true">&rsaquo;</span></a></div>
+  </div>
+</section>
+
+<section class="sec news-top" id="news" aria-labelledby="news-title">
+  <div class="wrap">
+    <div class="head"><h2 id="news-title">News</h2><a class="more" href="experience.html">Full experience</a></div>
+    <ul class="news cards"><li class="lead"><span class="chi-mark sm" aria-hidden="true">CHI<i>2027</i></span><time>December 2026</time><div><h3><a href="projects/mrpilot.html">MRPilot accepted to CHI 2027</a></h3><p>Our paper on supervising LLM-based multi-robot teams through mixed reality was accepted to the ACM CHI Conference on Human Factors in Computing Systems.</p></div></li><li><time>December 2026</time><div><h3><a href="projects/stock-overflow.html">Launched Stock Overflow</a></h3><p>An in-browser lab that tests 14 machine-learning models against simply holding, on data that updates every weekday.</p></div></li><li><time>December 2026</time><div><h3><a href="projects/cqb-trainer.html">Building CQB Trainer</a></h3><p>Leading a new mixed-reality training project that combines eye tracking and haptic feedback.</p></div></li><li><time>November 2026</time><div><h3><a href="projects/autoestima.html">Autoestima finished</a></h3><p>Our CSC 422 used-car pricing project became a full web app: photo recognition, valuations, a five-year forecast and a feed that learns.</p></div></li><li><time>October 2026</time><div><h3>MRPilot preprint on arXiv</h3><p>Our paper on supervising LLM-based multi-robot teams through mixed reality is now available as a preprint at <a href="https://arxiv.org/abs/2610.07477" target="_blank" rel="noopener">arXiv:2610.07477</a>.</p></div></li></ul>
   </div>
 </section>
 
@@ -67,42 +82,42 @@
         <a class="hcard shot" href="projects/mrpilot.html">
           <p class="say"><b>MRPilot.</b> Supervising LLM-driven robot teams from mixed reality. Accepted to CHI 2027.</p>
           <span class="lnk">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span>
-          <div class="pic" aria-hidden="true"><img src="images/mrpilot/execution.jpg?v=1" alt="" loading="lazy"></div>
+          <div class="pic" aria-hidden="true"><img src="images/mrpilot/execution.jpg?v=1" alt="" loading="lazy" width="1600" height="837"></div>
         </a>
       </li>
       <li class="slide" id="hl-2" aria-roledescription="slide" aria-label="2 of 6: Attention-Aware AI Agent">
         <a class="hcard shot" href="projects/attention-agent.html">
           <p class="say"><b>Attention-Aware AI Agent.</b> Neon XR eye tracking tells a VR agent when you’re stuck, so help arrives before you ask.</p>
           <span class="lnk">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span>
-          <div class="pic prod" aria-hidden="true"><img src="images/products/neon-xr.webp?v=1" alt="" loading="lazy"></div>
+          <div class="pic prod" aria-hidden="true"><img src="images/products/neon-xr.webp?v=1" alt="" loading="lazy" width="1600" height="1167"></div>
         </a>
       </li>
       <li class="slide" id="hl-3" aria-roledescription="slide" aria-label="3 of 6: PulseCoach">
         <a class="hcard shot" href="projects/pulsecoach.html">
           <p class="say"><b>PulseCoach.</b> An AI coach reads your heartbeat and skin response, then times calming cues to the quiet phase of each beat.</p>
           <span class="lnk">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span>
-          <div class="pic prod" aria-hidden="true"><img src="images/products/emotibit.webp?v=1" alt="" loading="lazy"></div>
+          <div class="pic prod" aria-hidden="true"><img src="images/products/emotibit.webp?v=1" alt="" loading="lazy" width="1600" height="639"></div>
         </a>
       </li>
       <li class="slide" id="hl-4" aria-roledescription="slide" aria-label="4 of 6: Autoestima">
         <a class="hcard shot" href="projects/autoestima.html">
           <p class="say"><b>Autoestima.</b> Photograph a car. Get its value today, a five-year forecast and a deal grade, from a model with 15.1% median error.</p>
           <span class="lnk">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span>
-          <div class="pic" aria-hidden="true"><img src="images/autoestima/desktop-home.jpg?v=1" alt="" loading="lazy"></div>
+          <div class="pic" aria-hidden="true"><img src="images/autoestima/desktop-home.jpg?v=1" alt="" loading="lazy" width="800" height="500"></div>
         </a>
       </li>
       <li class="slide" id="hl-5" aria-roledescription="slide" aria-label="5 of 6: CQB Trainer">
         <a class="hcard shot" href="projects/cqb-trainer.html">
           <p class="say"><b>CQB Trainer.</b> A mixed-reality training system that brings eye tracking and haptic feedback together.</p>
           <span class="lnk">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span>
-          <div class="pic prod" aria-hidden="true"><img src="images/products/vr-rifle.webp?v=1" alt="" loading="lazy"></div>
+          <div class="pic prod" aria-hidden="true"><img src="images/products/vr-rifle.webp?v=1" alt="" loading="lazy" width="1500" height="485"></div>
         </a>
       </li>
       <li class="slide" id="hl-6" aria-roledescription="slide" aria-label="6 of 6: Playground+">
         <a class="hcard shot" href="projects/playground-plus.html">
           <p class="say"><b>Playground+.</b> A projected play space with depth sensing, where an AI writes games around the toys on the floor.</p>
           <span class="lnk">View project<span class="chev" aria-hidden="true">&rsaquo;</span></span>
-          <div class="pic" aria-hidden="true"><img src="images/playground.jpg?v=2" alt="" loading="lazy"></div>
+          <div class="pic" aria-hidden="true"><img src="images/playground.jpg?v=2" alt="" loading="lazy" width="1280" height="720"></div>
         </a>
       </li>
     </ul>
@@ -118,18 +133,18 @@
     <div class="gnav"><button type="button" data-g="-1" aria-label="Scroll the hardware list back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><button type="button" data-g="1" aria-label="Scroll the hardware list forward"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
   </div>
   <ul class="grail" data-grail>
-      <li class="gcard"><a href="projects/attention-agent.html"><div class="gpic prod"><img src="images/products/neon-xr.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>Pupil Labs Neon XR</h3><p>Research-grade eye tracking that clips inside the headset. The sensor behind my gaze and training work.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: Pupil Labs</small></li>
-      <li class="gcard"><a href="projects/attention-agent.html"><div class="gpic prod"><img src="images/products/quest3.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>Meta Quest 3</h3><p>Colour-passthrough mixed reality, and my main headset for gaze and training work.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: Meta</small></li>
-      <li class="gcard"><a href="projects/attention-agent.html"><div class="gpic prod"><img src="images/products/vision-pro.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>Apple Vision Pro</h3><p>Eyes and hands as the whole interface: the gaze-first interaction my research builds toward.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: LR.127, CC BY 4.0, edited</small></li>
-      <li class="gcard"><a href="projects/cqb-trainer.html"><div class="gpic prod"><img src="images/products/quest3s.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>Meta Quest 3S</h3><p>Quest 3&rsquo;s mixed reality at a lower price, which matters when a study needs several headsets.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: Jakub T. Jankiewicz, CC BY-SA 4.0, edited</small></li>
-      <li class="gcard"><a href="projects/pulsecoach.html"><div class="gpic prod"><img src="images/products/xreal-air.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>XREAL glasses</h3><p>Light AR glasses that put PulseCoach&rsquo;s calming cues in the edge of your vision.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: KKPCW (Kyu3), CC BY-SA 4.0, edited</small></li>
-      <li class="gcard"><a href="projects/pulsecoach.html"><div class="gpic prod"><img src="images/products/emotibit.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>EmotiBit</h3><p>An open-source wearable that streams skin response, heart rhythm and motion. PulseCoach reads stress from it in real time.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: EmotiBit, MIT License, edited</small></li>
-      <li class="gcard"><a href="projects/playground-plus.html"><div class="gpic prod"><img src="images/products/stereo-camera.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>Stereo depth cameras</h3><p>Two lenses, one depth map. A ZED 2i does this for Playground+, at 60 FPS in 720p.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: Stereolabs</small></li>
-      <li class="gcard"><a href="projects/playground-plus.html"><div class="gpic prod"><img src="images/products/projector.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>Projectors</h3><p>Turn the floor into the screen. Playground+ pairs one with depth cameras so the floor knows who is playing.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: XGIMI</small></li>
-      <li class="gcard"><a href="projects/playground-plus.html"><div class="gpic prod"><img src="images/products/depth-camera.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>Depth cameras</h3><p>Cameras that measure distance as well as colour, so a system knows where people and objects are in 3D.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: Syced, CC0, edited</small></li>
-      <li class="gcard"><a href="projects/cqb-trainer.html"><div class="gpic prod"><img src="images/products/vr-rifle.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>Rifle trainers</h3><p>Rifle-shaped controllers give mixed-reality training a realistic weight, grip and trigger.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: ACE</small></li>
-      <li class="gcard"><a href="projects/cqb-trainer.html"><div class="gpic prod"><img src="images/products/haptic-vest.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>Haptic vests</h3><p>Vibration motors across the chest and back, so a trainee feels contact as well as seeing it.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: bHaptics</small></li>
-      <li class="gcard"><a href="projects/mrpilot.html"><div class="gpic prod"><img src="images/products/robot-arm.webp?v=1" alt="" loading="lazy"></div><div class="gtxt"><h3>Robot teammates</h3><p>Collaborative robots like this are the teammates MRPilot lets people supervise from mixed reality.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: Auledas, CC BY-SA 4.0, edited</small></li>
+      <li class="gcard"><a href="projects/attention-agent.html"><div class="gpic prod"><img src="images/products/neon-xr.webp?v=1" alt="" loading="lazy" width="1600" height="1167"></div><div class="gtxt"><h3>Pupil Labs Neon XR</h3><p>Research-grade eye tracking that clips inside the headset. The sensor behind my gaze and training work.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: Pupil Labs</small></li>
+      <li class="gcard"><a href="projects/attention-agent.html"><div class="gpic prod"><img src="images/products/quest3.webp?v=1" alt="" loading="lazy" width="1534" height="974"></div><div class="gtxt"><h3>Meta Quest 3</h3><p>Colour-passthrough mixed reality, and my main headset for gaze and training work.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: Meta</small></li>
+      <li class="gcard"><a href="projects/attention-agent.html"><div class="gpic prod"><img src="images/products/vision-pro.webp?v=1" alt="" loading="lazy" width="1295" height="1063"></div><div class="gtxt"><h3>Apple Vision Pro</h3><p>Eyes and hands as the whole interface: the gaze-first interaction my research builds toward.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: LR.127, CC BY 4.0, edited</small></li>
+      <li class="gcard"><a href="projects/cqb-trainer.html"><div class="gpic prod"><img src="images/products/quest3s.webp?v=1" alt="" loading="lazy" width="1375" height="1161"></div><div class="gtxt"><h3>Meta Quest 3S</h3><p>Quest 3&rsquo;s mixed reality at a lower price, which matters when a study needs several headsets.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: Jakub T. Jankiewicz, CC BY-SA 4.0, edited</small></li>
+      <li class="gcard"><a href="projects/pulsecoach.html"><div class="gpic prod"><img src="images/products/xreal-air.webp?v=1" alt="" loading="lazy" width="1356" height="666"></div><div class="gtxt"><h3>XREAL glasses</h3><p>Light AR glasses that put PulseCoach&rsquo;s calming cues in the edge of your vision.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: KKPCW (Kyu3), CC BY-SA 4.0, edited</small></li>
+      <li class="gcard"><a href="projects/pulsecoach.html"><div class="gpic prod"><img src="images/products/emotibit.webp?v=1" alt="" loading="lazy" width="1600" height="639"></div><div class="gtxt"><h3>EmotiBit</h3><p>An open-source wearable that streams skin response, heart rhythm and motion. PulseCoach reads stress from it in real time.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: EmotiBit, MIT License, edited</small></li>
+      <li class="gcard"><a href="projects/playground-plus.html"><div class="gpic prod"><img src="images/products/stereo-camera.webp?v=1" alt="" loading="lazy" width="1519" height="316"></div><div class="gtxt"><h3>Stereo depth cameras</h3><p>Two lenses, one depth map. A ZED 2i does this for Playground+, at 60 FPS in 720p.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: Stereolabs</small></li>
+      <li class="gcard"><a href="projects/playground-plus.html"><div class="gpic prod"><img src="images/products/projector.webp?v=1" alt="" loading="lazy" width="1253" height="807"></div><div class="gtxt"><h3>Projectors</h3><p>Turn the floor into the screen. Playground+ pairs one with depth cameras so the floor knows who is playing.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: XGIMI</small></li>
+      <li class="gcard"><a href="projects/playground-plus.html"><div class="gpic prod"><img src="images/products/depth-camera.webp?v=1" alt="" loading="lazy" width="801" height="245"></div><div class="gtxt"><h3>Depth cameras</h3><p>Cameras that measure distance as well as colour, so a system knows where people and objects are in 3D.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: Syced, CC0, edited</small></li>
+      <li class="gcard"><a href="projects/cqb-trainer.html"><div class="gpic prod"><img src="images/products/vr-rifle.webp?v=1" alt="" loading="lazy" width="1500" height="485"></div><div class="gtxt"><h3>Rifle trainers</h3><p>Rifle-shaped controllers give mixed-reality training a realistic weight, grip and trigger.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: ACE</small></li>
+      <li class="gcard"><a href="projects/cqb-trainer.html"><div class="gpic prod"><img src="images/products/haptic-vest.webp?v=1" alt="" loading="lazy" width="898" height="1365"></div><div class="gtxt"><h3>Haptic vests</h3><p>Vibration motors across the chest and back, so a trainee feels contact as well as seeing it.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Image: bHaptics</small></li>
+      <li class="gcard"><a href="projects/mrpilot.html"><div class="gpic prod"><img src="images/products/robot-arm.webp?v=2" alt="" loading="lazy" width="960" height="901"></div><div class="gtxt"><h3>Robot teammates</h3><p>Collaborative robots like this are the teammates MRPilot lets people supervise from mixed reality.</p><span class="lnk">Related project<span class="chev" aria-hidden="true">&rsaquo;</span></span></div></a><small>Photo: Auledas, CC BY-SA 4.0, edited</small></li>
   </ul>
 </section>
 
@@ -155,10 +170,20 @@
         <div>
           <h3><a href="projects/mrpilot.html">MRPilot: Supervising and Intervening LLM-Based Multi-Robot Teams through Mixed Reality</a></h3>
           <p class="by">Xiaoran Yang, Xun Qian, Yang Zhan, <b>Nathan Tran</b>, Ziyi Liu, Qiao Jin</p>
-          <p class="venue">ACM CHI 2027 &middot; arXiv:2610.07477</p>
+          <p class="venue"><span class="chi-mark sm" aria-hidden="true">CHI<i>2027</i></span>ACM CHI 2027, accepted &middot; arXiv:2610.07477</p>
           <div class="refs"><a class="tl" href="https://arxiv.org/abs/2610.07477" target="_blank" rel="noopener">arXiv<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a class="tl" href="projects/mrpilot.html">Project page</a></div>
+          <details class="bib"><summary>BibTeX</summary><pre tabindex="0" aria-label="BibTeX for MRPilot"><code>@misc{yang2026mrpilot,
+  title  = {MRPilot: Supervising and Intervening LLM-Based
+            Multi-Robot Teams through Mixed Reality},
+  author = {Yang, Xiaoran and Qian, Xun and Zhan, Yang and
+            Tran, Nathan and Liu, Ziyi and Jin, Qiao},
+  year   = {2026},
+  eprint = {2610.07477},
+  archivePrefix = {arXiv},
+  note   = {Accepted to ACM CHI 2027}
+}</code></pre></details>
         </div>
-        <span class="yr">2026</span>
+        <span class="yr">2027</span>
       </li>
       <li class="paper">
         <div>
@@ -177,21 +202,15 @@
   <div class="wrap duo">
     <a class="dcard" href="experience.html">
       <h2>Experience</h2><p>Lab research, teaching and coaching.</p><span class="lnk">Learn more<span class="chev" aria-hidden="true">&rsaquo;</span></span>
-      <div class="dpic"><img src="images/coach.jpg" alt="Nathan coaching swimmers poolside with a clipboard." loading="lazy"></div>
+      <div class="dpic"><img src="images/coach.jpg" alt="Nathan coaching swimmers poolside with a clipboard." loading="lazy" width="322" height="430"></div>
     </a>
     <a class="dcard" href="about.html">
       <h2>About me</h2><p>National-level weightlifter. Lifelong athlete.</p><span class="lnk">Learn more<span class="chev" aria-hidden="true">&rsaquo;</span></span>
-      <div class="dpic"><img src="images/life-2.jpg" alt="Nathan holding a barbell overhead at a weightlifting meet." loading="lazy"></div>
+      <div class="dpic"><img src="images/life-2.jpg" alt="Nathan holding a barbell overhead at a weightlifting meet." loading="lazy" width="900" height="1200"></div>
     </a>
   </div>
 </section>
 
-<section class="sec">
-  <div class="wrap">
-    <div class="head"><h2>News</h2><a class="more" href="experience.html">Full experience</a></div>
-    <ul class="news"><li><time>December 2026</time><div><h3><a href="projects/mrpilot.html">MRPilot accepted to CHI 2027</a></h3><p>Our paper on supervising LLM-based multi-robot teams through mixed reality was accepted to the ACM CHI Conference on Human Factors in Computing Systems.</p></div></li><li><time>December 2026</time><div><h3><a href="projects/stock-overflow.html">Launched Stock Overflow</a></h3><p>An in-browser lab that tests 14 machine-learning models against simply holding, on data that updates every weekday.</p></div></li><li><time>December 2026</time><div><h3><a href="projects/cqb-trainer.html">Building CQB Trainer</a></h3><p>Leading a new mixed-reality training project that combines eye tracking and haptic feedback.</p></div></li><li><time>November 2026</time><div><h3><a href="projects/autoestima.html">Autoestima finished</a></h3><p>Our CSC 422 used-car pricing project became a full web app: photo recognition, valuations, a five-year forecast and a feed that learns.</p></div></li><li><time>October 2026</time><div><h3>MRPilot preprint on arXiv</h3><p>Our paper on supervising LLM-based multi-robot teams through mixed reality is now available as a preprint at <a href="https://arxiv.org/abs/2610.07477" target="_blank" rel="noopener">arXiv:2610.07477</a>.</p></div></li></ul>
-  </div>
-</section>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -203,6 +222,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="site.js?v=47"></script>
+<script src="site.js?v=48"></script>
 </body>
 </html>

@@ -9,13 +9,19 @@
 <meta property="og:title" content="CQB Trainer · Nathan Tran">
 <meta property="og:description" content="CQB Trainer: a mixed-reality room-clearing trainer that uses eye tracking and haptics to score where a trainee looks.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://nathan-tran2.github.io/projects/cqb-trainer.html">
+<meta property="og:url" content="https://nathan-tran2.github.io/projects/cqb-trainer.html">
+<meta property="og:image" content="https://nathan-tran2.github.io/images/og/cqb-trainer.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=47">
+<link rel="stylesheet" href="../site.css?v=54">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 </head>
 <body>
@@ -38,12 +44,12 @@
 <div class="wrap">
 <section class="tabp" id="overview" data-title="Overview" aria-label="Overview">
 <div class="tabhead"><h2>Overview</h2><p>In close quarters, <b>seeing the right thing first is the skill.</b> CQB Trainer measures it.</p></div>
-<dl class="meta"><div><dt>Role</dt><dd>Lead developer</dd></div><div><dt>Status</dt><dd>First prototype, in testing</dd></div><div><dt>Lab</dt><dd>Extended Horizon Lab, NC State</dd></div><div><dt>Hardware</dt><dd>Meta Quest 3, Pupil Labs Neon XR, haptics</dd></div></dl><figure class="hero-pic photo prod"><img src="../images/products/vr-rifle.webp?v=1" alt="A white rifle-shaped training controller with orange grip and trigger." loading="lazy"><figcaption>Rifle-shaped training controllers put a realistic prop in the trainee’s hands. Image: ACE.</figcaption></figure><ul class="keys"><li><b>Your real room.</b>The trainee sees their actual room through passthrough, with virtual people placed in it.</li><li><b>Every look is scored.</b>Because the app knows each person’s role, it can tell whether the trainee looked at the right person, and their hands, first.</li><li><b>Built on my gaze toolkit.</b>The eye-tracking scripts come straight from my Attention-Aware AI Agent project, so a fix in one carries to the other.</li></ul><section class="doc"><h3 class="dh">What it is</h3><div class="body"><p>One trainee wears a Meta Quest 3 with a Pupil Labs Neon XR eye tracker and clears a room holding a training controller. Eye tracking inside the headset and haptic feedback on the body let training respond to <b>where a trainee looks and what they feel</b>, not only what they do.</p><p>After each drill a summary appears in front of the trainee and is saved for analysis.</p></div></section>
+<dl class="meta"><div><dt>Role</dt><dd>Lead developer</dd></div><div><dt>Status</dt><dd>First prototype, in testing</dd></div><div><dt>Lab</dt><dd>Extended Horizon Lab, NC State</dd></div><div><dt>Hardware</dt><dd>Meta Quest 3, Pupil Labs Neon XR, haptics</dd></div></dl><figure class="hero-pic photo prod"><img fetchpriority="high" src="../images/products/vr-rifle.webp?v=1" alt="A white rifle-shaped training controller with orange grip and trigger." width="1500" height="485"><figcaption>Rifle-shaped training controllers put a realistic prop in the trainee’s hands. Image: ACE.</figcaption></figure><ul class="keys"><li><b>Your real room.</b>The trainee sees their actual room through passthrough, with virtual people placed in it.</li><li><b>Every look is scored.</b>Because the app knows each person’s role, it can tell whether the trainee looked at the right person, and their hands, first.</li><li><b>Built on my gaze toolkit.</b>The eye-tracking scripts come straight from my Attention-Aware AI Agent project, so a fix in one carries to the other.</li></ul><section class="doc"><h3 class="dh">What it is</h3><div class="body"><p>One trainee wears a Meta Quest 3 with a Pupil Labs Neon XR eye tracker and clears a room holding a training controller. Eye tracking inside the headset and haptic feedback on the body let training respond to <b>where a trainee looks and what they feel</b>, not only what they do.</p><p>After each drill a summary appears in front of the trainee and is saved for analysis.</p></div></section>
 <p class="nexttab"><a href="#how"><span>Next</span>How it works<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
 </section>
 <section class="tabp" id="how" data-title="How it works" aria-label="How it works">
 <div class="tabhead"><h2>How it works</h2><p>A drill, from the doorway to the summary.</p></div>
-<ol class="flow"><li><figure class="prod"><img src="../images/products/quest3.webp?v=1" alt="A Meta Quest 3 headset with its controllers." loading="lazy"></figure><div><h3>Place the scenario in your room</h3><p>Stand at a real doorway and press one button: the scenario is placed one metre in front of you, facing the way you face. You set the room’s width and depth to match your real one, so no one ends up inside a wall.</p></div></li><li><figure class="prod"><img src="../images/products/neon-xr.webp?v=1" alt="The Neon XR eye-tracking module beside the headset it mounts in." loading="lazy"></figure><div><h3>Eye tracking follows every look</h3><p>The Neon XR gaze ray is turned into the room every frame, smoothed, and checked against each person, their hands and each corner.</p></div></li><li><figure class="prod"><img src="../images/products/vr-rifle.webp?v=1" alt="A rifle-shaped training controller." loading="lazy"></figure><div><h3>The controller becomes the trainer</h3><p>A model is drawn over the controller, with a ray down the barrel. If that ray covers a teammate or a hostage, the controller buzzes.</p></div></li><li><figure class="prod"><img src="../images/products/haptic-vest.webp?v=1" alt="A black haptic vest." loading="lazy"></figure><div><h3>Feel it on the body</h3><p>Haptic feedback starts with the controller and extends to body-worn haptics, so contact is felt as well as seen.</p></div></li></ol><section class="doc"><h3 class="dh">Night mode</h3><div class="body"><p>A simulated night-vision mode narrows the field of view and darkens, tints and adds grain to the passthrough view, so the same drill can be run in low light.</p></div></section>
+<ol class="flow"><li><figure class="prod"><img src="../images/products/quest3.webp?v=1" alt="A Meta Quest 3 headset with its controllers." loading="lazy" width="1534" height="974"></figure><div><h3>Place the scenario in your room</h3><p>Stand at a real doorway and press one button: the scenario is placed one metre in front of you, facing the way you face. You set the room’s width and depth to match your real one, so no one ends up inside a wall.</p></div></li><li><figure class="prod"><img src="../images/products/neon-xr.webp?v=1" alt="The Neon XR eye-tracking module beside the headset it mounts in." loading="lazy" width="1600" height="1167"></figure><div><h3>Eye tracking follows every look</h3><p>The Neon XR gaze ray is turned into the room every frame, smoothed, and checked against each person, their hands and each corner.</p></div></li><li><figure class="prod"><img src="../images/products/vr-rifle.webp?v=1" alt="A rifle-shaped training controller." loading="lazy" width="1500" height="485"></figure><div><h3>The controller becomes the trainer</h3><p>A model is drawn over the controller, with a ray down the barrel. If that ray covers a teammate or a hostage, the controller buzzes.</p></div></li><li><figure class="prod"><img src="../images/products/haptic-vest.webp?v=1" alt="A black haptic vest." loading="lazy" width="898" height="1365"></figure><div><h3>Feel it on the body</h3><p>Haptic feedback starts with the controller and extends to body-worn haptics, so contact is felt as well as seen.</p></div></li></ol><section class="doc"><h3 class="dh">Night mode</h3><div class="body"><p>A simulated night-vision mode narrows the field of view and darkens, tints and adds grain to the passthrough view, so the same drill can be run in low light.</p></div></section>
 <p class="nexttab"><a href="#measures"><span>Next</span>What it measures<span class="chev" aria-hidden="true">&rsaquo;</span></a></p>
 </section>
 <section class="tabp" id="measures" data-title="What it measures" aria-label="What it measures">
@@ -62,7 +68,7 @@
   </nav>
 </div>
 <div style="height:clamp(72px,9vw,120px)"></div>
-<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><img src="" alt=""><p></p></dialog>
+<dialog class="lb" aria-label="Enlarged picture"><button class="x" type="button" aria-label="Close">&times;</button><button class="lb-nav lb-prev" type="button" aria-label="Previous picture">&lsaquo;</button><button class="lb-nav lb-next" type="button" aria-label="Next picture">&rsaquo;</button><img src="" alt=""><p></p></dialog>
 </main>
 <footer class="foot">
   <div class="wrap">
@@ -74,6 +80,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="../site.js?v=47"></script>
+<script src="../site.js?v=48"></script>
 </body>
 </html>

@@ -685,3 +685,57 @@ figure.wide-fig figcaption { font-size: 13px; color: var(--mut); padding: 10px 1
 .flow > li:only-child h3::before { display: none; }
 .flow figure.phone { max-width: 300px; width: 100%; justify-self: center; border-radius: 22px; }
 .flow figure.phone img { max-height: 600px; object-fit: cover; object-position: top; }
+.lb .lb-nav { position: fixed; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); background: rgba(30,30,32,.8); color: #fff; font-size: 26px; line-height: 1; cursor: pointer; }
+.lb .lb-prev { left: 16px; } .lb .lb-next { right: 16px; }
+.lb .x:focus-visible, .lb .lb-nav:focus-visible { outline: 2px solid #2997FF; outline-offset: 2px; }
+
+/* Printing: every tab, no navigation, pictures kept to the page */
+@media print {
+  :root { --bg: #fff; --card: #fff; --card2: #f5f5f7; --ink: #000; --mut: #333; --rule: #ccc; }
+  body { background: #fff !important; color: #000 !important; }
+  .top, .localnav, .menu, .theme, .pager, .nexttab, .foot .cta, .lb, .skip, .gnav, .cdots, .pp, .hud { display: none !important; }
+  .tabp[hidden] { display: block !important; }
+  .tabp { break-before: page; } .tabp:first-of-type { break-before: auto; }
+  img { max-height: 9cm; width: auto !important; max-width: 100% !important; }
+  .flow > li, .findings li, .gallery figure, figure { break-inside: avoid; }
+  .gallery { grid-template-columns: repeat(2, 1fr); }
+  a { color: #000 !important; text-decoration: underline; }
+}
+
+/* CHI 2027: announcement, mark, and news row */
+.chi-mark { display: inline-flex; align-items: baseline; gap: 3px; flex: none; font-weight: 800; letter-spacing: -.02em; font-size: 15px; line-height: 1; padding: 6px 9px; border-radius: 8px; background: #F5F5F7; color: #000; }
+.chi-mark i { font-style: normal; font-weight: 600; font-size: .72em; letter-spacing: 0; opacity: .7; }
+.chi-mark.sm { font-size: 12px; padding: 4px 7px; border-radius: 6px; margin-right: 10px; vertical-align: 1px; }
+:root[data-theme="light"] .chi-mark { background: #1D1D1F; color: #fff; }
+.chi-pill { display: inline-flex; align-items: center; gap: 12px; padding: 6px 16px 6px 6px; border-radius: 999px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.06); color: #F5F5F7; font-size: 15px; line-height: 1.3; text-align: left; margin-bottom: 22px; max-width: 100%; transition: background .2s, border-color .2s; }
+.chi-pill .chi-mark { background: #F5F5F7; color: #000; border-radius: 999px; padding: 7px 11px; }
+.chi-pill .chi-say { color: #A1A1A6; } .chi-pill .chi-say b { color: #F5F5F7; font-weight: 600; }
+.chi-pill .chev { color: #2997FF; font-size: 20px; }
+.chi-pill:hover { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.35); }
+:root[data-theme="light"] .hero-x .chi-pill .chi-mark { background: #F5F5F7; color: #000; }
+@media (max-width: 560px) { .chi-pill { font-size: 13px; border-radius: 18px; } }
+
+.news-top { padding-top: clamp(28px, 4vw, 48px); }
+.news.cards { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 700px) { .news.cards { grid-template-columns: repeat(2, 1fr); } .news.cards li.lead { grid-column: span 2; } }
+@media (min-width: 1180px) { .news.cards { grid-template-columns: repeat(5, 1fr); } .news.cards li.lead { grid-column: auto; } }
+.news.cards li, .news.cards li:last-child { display: flex; flex-direction: column; gap: 8px; padding: 20px; border: 1px solid var(--rule); border-radius: 18px; background: var(--card); }
+.news.cards li.lead { border-color: color-mix(in srgb, var(--ink) 45%, transparent); }
+.news.cards li .chi-mark { align-self: flex-start; margin: 0 0 4px; }
+.news.cards time { font-size: 13px; }
+.news.cards h3 { font-size: 17px; line-height: 1.3; }
+.news.cards p { font-size: 14px; line-height: 1.45; }
+
+.chi-line { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; margin: 10px 0 -2px; }
+
+/* width/height attributes only reserve the shape; CSS decides the size */
+:where(img[width][height]) { width: auto; height: auto; }
+.bib { margin-top: 12px; }
+.bib summary { display: inline-flex; align-items: center; min-height: 44px; cursor: pointer; font-size: 14px; color: var(--mut); }
+.bib summary:hover { color: var(--ink); }
+.bib pre { margin: 6px 0 0; padding: 14px 16px; border: 1px solid var(--rule); border-radius: 12px; background: var(--card); font-size: 12.5px; line-height: 1.5; overflow-x: auto; white-space: pre; }
+.paper > div { min-width: 0; }
+.bib pre { max-width: 100%; }
+.bib summary::before { content: "\203A"; display: inline-block; margin-right: 8px; font-size: 18px; transition: transform .2s; }
+.bib[open] summary::before { transform: rotate(90deg); }
+.bib summary::-webkit-details-marker { display: none; }
