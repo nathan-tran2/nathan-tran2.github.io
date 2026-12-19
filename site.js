@@ -180,6 +180,7 @@
   }
   if (fine) {
     hero.addEventListener("pointermove", function (e) {
+      if (e.target.closest && e.target.closest(".news-side")) { hero.classList.remove("gazing", "fixed"); if (tilt) tilt.style.transform = ""; return; }
       var h = hero.getBoundingClientRect(), x = e.clientX - h.left, y = e.clientY - h.top, now = performance.now();
       hero.classList.add("gazing"); px = x; py = y;
       ret.style.transform = "translate(" + x + "px," + y + "px)";

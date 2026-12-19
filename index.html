@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=54">
+<link rel="stylesheet" href="site.css?v=58">
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://nathan-tran2.github.io/#me", "name": "Nathan Tran", "url": "https://nathan-tran2.github.io/", "email": "mailto:Nathantran247@gmail.com", "jobTitle": "Undergraduate Researcher", "affiliation": {"@type": "Organization", "name": "Extended Horizon Lab, North Carolina State University"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "North Carolina State University"}, "knowsAbout": ["Human-computer interaction", "Extended reality", "Eye tracking", "Physiological sensing", "AI agents"], "sameAs": ["https://www.linkedin.com/in/nathan-tran2/", "https://scholar.google.com/citations?user=fZ4rutkAAAAJ", "https://github.com/nathan-tran2"]}, {"@type": "ScholarlyArticle", "name": "MRPilot: Supervising and Intervening LLM-Based Multi-Robot Teams through Mixed Reality", "author": [{"@type": "Person", "name": "Xiaoran Yang"}, {"@type": "Person", "name": "Xun Qian"}, {"@type": "Person", "name": "Yang Zhan"}, {"@id": "https://nathan-tran2.github.io/#me"}, {"@type": "Person", "name": "Ziyi Liu"}, {"@type": "Person", "name": "Qiao Jin"}], "sameAs": "https://arxiv.org/abs/2610.07477", "url": "https://nathan-tran2.github.io/projects/mrpilot.html", "publication": {"@type": "PublicationEvent", "name": "ACM CHI Conference on Human Factors in Computing Systems (CHI 2027)"}}]}</script>
 </head>
@@ -45,6 +45,7 @@
     <h1 id="hero-title">Nathan Tran</h1>
     <p class="big">Building systems that notice you.</p>
   </div>
+  <div class="stage-row">
   <figure class="stage-pic gaze-demo" data-gaze>
     <div class="tilt" data-tilt><img src="images/gear-neon-xr.jpg?v=1" fetchpriority="high" alt="A Pupil Labs Neon XR eye-tracking module on its mount, beside the Meta Quest 3 headset it fits inside." width="1135" height="575">
       <button type="button" class="hs" data-hs="module" style="left:32.5%;top:64%" aria-expanded="false" aria-controls="hs-module" aria-label="Neon module"><i class="ring" aria-hidden="true"></i><i class="core" aria-hidden="true"></i></button>
@@ -59,6 +60,8 @@
     </div>
     <figcaption class="demo-hint"><span class="m">Your cursor stands in for your eyes. Rest it on a part of the headset and the agent steps in.</span><span class="t">Tap a point on the headset to see what each part does.</span></figcaption>
   </figure>
+  <section class="news-side" id="news" aria-labelledby="news-title"><h2 id="news-title">News</h2><ul><li class="lead"><span class="chi-mark sm" aria-hidden="true">CHI<i>2027</i></span><time>December 2026</time><a href="projects/mrpilot.html">MRPilot accepted to CHI 2027</a><p>Our paper on supervising LLM-based robot teams through mixed reality is accepted to ACM CHI 2027.</p></li><li><time>December 2026</time><a href="projects/stock-overflow.html">Launched Stock Overflow</a></li><li><time>December 2026</time><a href="projects/cqb-trainer.html">Building CQB Trainer</a></li><li><time>November 2026</time><a href="projects/autoestima.html">Autoestima finished</a></li><li><time>October 2026</time><a href="https://arxiv.org/abs/2610.07477" target="_blank" rel="noopener">MRPilot preprint on arXiv<span class="vh"> (opens in a new tab)</span></a></li></ul><a class="more" href="experience.html">Full experience<span class="chev" aria-hidden="true">&rsaquo;</span></a></section>
+  </div>
   <canvas class="gaze-trail" aria-hidden="true"></canvas>
   <div class="reticle" aria-hidden="true"><i></i></div>
   <div class="wrap bottom-copy">
@@ -67,12 +70,6 @@
   </div>
 </section>
 
-<section class="sec news-top" id="news" aria-labelledby="news-title">
-  <div class="wrap">
-    <div class="head"><h2 id="news-title">News</h2><a class="more" href="experience.html">Full experience</a></div>
-    <ul class="news cards"><li class="lead"><span class="chi-mark sm" aria-hidden="true">CHI<i>2027</i></span><time>December 2026</time><div><h3><a href="projects/mrpilot.html">MRPilot accepted to CHI 2027</a></h3><p>Our paper on supervising LLM-based multi-robot teams through mixed reality was accepted to the ACM CHI Conference on Human Factors in Computing Systems.</p></div></li><li><time>December 2026</time><div><h3><a href="projects/stock-overflow.html">Launched Stock Overflow</a></h3><p>An in-browser lab that tests 14 machine-learning models against simply holding, on data that updates every weekday.</p></div></li><li><time>December 2026</time><div><h3><a href="projects/cqb-trainer.html">Building CQB Trainer</a></h3><p>Leading a new mixed-reality training project that combines eye tracking and haptic feedback.</p></div></li><li><time>November 2026</time><div><h3><a href="projects/autoestima.html">Autoestima finished</a></h3><p>Our CSC 422 used-car pricing project became a full web app: photo recognition, valuations, a five-year forecast and a feed that learns.</p></div></li><li><time>October 2026</time><div><h3>MRPilot preprint on arXiv</h3><p>Our paper on supervising LLM-based multi-robot teams through mixed reality is now available as a preprint at <a href="https://arxiv.org/abs/2610.07477" target="_blank" rel="noopener">arXiv:2610.07477</a>.</p></div></li></ul>
-  </div>
-</section>
 
 <section class="sec hl" id="highlights" aria-labelledby="hl-title">
   <div class="wrap"><h2 id="hl-title" class="xl">Get the highlights</h2></div>
@@ -222,6 +219,6 @@
     <div class="base"><span>&copy; 2026 Nathan Tran</span><nav aria-label="Elsewhere"><a href="https://www.linkedin.com/in/nathan-tran2/" target="_blank" rel="noopener">LinkedIn<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a><a href="https://scholar.google.com/citations?user=fZ4rutkAAAAJ" target="_blank" rel="noopener">Google Scholar<svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="vh"> (opens in a new tab)</span></a></nav></div>
   </div>
 </footer>
-<script src="site.js?v=48"></script>
+<script src="site.js?v=49"></script>
 </body>
 </html>
